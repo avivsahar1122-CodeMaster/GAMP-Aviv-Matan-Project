@@ -1,0 +1,11 @@
+﻿ob_id,date,account,account_name,description,debit_ils,credit_ils,settled_by
+OB-01,2026-11-01,1020,Bank current account,Bank balance (bank statement Oct 31),80000.00,0.00,Bank statement
+OB-02,2026-11-01,1010,Cash on hand (register + safe),Register float,500.00,0.00,Stays in register
+OB-03,2026-11-01,1010,Cash on hand (register + safe),Undeposited October cash (Z reports Oct 28-30),16500.00,0.00,DEP-2611-01
+OB-04,2026-11-01,1110,Card and Bit clearing,Card & Bit clearing - sales Thu Oct 29,13500.00,0.00,Bank credit Nov 1
+OB-05,2026-11-01,1110,Card and Bit clearing,Card & Bit clearing - sales Fri Oct 30,14000.00,0.00,Bank credit Nov 1
+OB-06,2026-11-01,1300,Inventory,Inventory at cost (opening_stock.csv),17170.00,0.00,Month-end valuation
+OB-07,2026-11-01,2100,Supplier payable - Sapaki,"Sapaki payable - October invoices (EOM+30, due Nov 30)",0.00,275000.00,Bank payment Nov 30
+OB-08,2026-11-01,2300,Salaries payable,October salaries payable (paid Nov 9),0.00,33040.00,Bank payment Nov 9
+OB-09,2026-11-01,2210,VAT payable to tax authority (settlement),October VAT payable (due Nov 15),0.00,14000.00,Bank payment Nov 15
+OB-10,2026-11-01,3000,Owner's equity,"Owner's equity (balancing figure, negative)",180370.00,0.00,

@@ -1,0 +1,9 @@
+﻿expense_id,vendor_id,vendor_invoice_no,description,account,invoice_date,due_date,net_ils,vat_ils,total_ils,paid_date,status_at_month_end
+EXP-2611-01,V-RENT,YP-2026-11,Rent November 2026,6200,2026-11-01,2026-11-01,20000.00,3600.00,23600.00,2026-11-01,Paid
+EXP-2611-02,V-POS,KS-88011,POS software subscription November,6250,2026-11-01,2026-11-02,200.00,36.00,236.00,2026-11-02,Paid
+EXP-2611-03,V-INS,SS-5511,Shop insurance November,6240,2026-11-01,2026-11-02,1000.00,180.00,1180.00,2026-11-02,Paid
+EXP-2611-04,V-MUNI,ARN-301122,Municipal tax (arnona) November,6210,2026-11-01,2026-11-10,4000.00,720.00,4720.00,2026-11-10,Paid
+EXP-2611-05,V-WATER,CW-77120,Water Oct 15 - Nov 11,6230,2026-11-12,2026-11-19,300.00,54.00,354.00,2026-11-19,Paid
+EXP-2611-06,V-POWER,CP-440912,Electricity Oct 15 - Nov 14,6220,2026-11-18,2026-11-25,3000.00,540.00,3540.00,2026-11-25,Paid
+EXP-2611-07,V-NILI,NILI-1126,Bookkeeping services November,6260,2026-11-30,2026-12-10,2000.00,360.00,2360.00,,Unpaid
+EXP-2611-08,V-PSP,PL-2611,Processing fee 0.7% of November card + Bit sales,6300,2026-11-30,2026-11-30,1939.05,0.00,1939.05,2026-11-30,Paid

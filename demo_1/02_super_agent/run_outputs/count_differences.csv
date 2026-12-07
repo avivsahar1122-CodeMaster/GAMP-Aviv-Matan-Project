@@ -1,0 +1,8 @@
+sku,name,location,book_qty,counted_qty,difference_qty,difference_value_ils
+DAI-003,Yellow cheese 200g,SHELF,19,18,-1,-10.00
+DRY-005,Olive oil 1L,SHELF,7,6,-1,-25.00
+DRY-007,Coffee 200g,SHELF,8,7,-1,-18.00
+BEV-004,Beer 500ml,SHELF,50,48,-2,-10.00
+BEV-005,Red wine,SHELF,2,1,-1,-30.00
+SNK-001,Chips,SHELF,26,25,-1,-3.00
+SNK-002,Chocolate bar,SHELF,27,26,-1,-3.00

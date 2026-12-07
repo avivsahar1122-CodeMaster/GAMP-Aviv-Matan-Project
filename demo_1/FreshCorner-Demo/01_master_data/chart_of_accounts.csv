@@ -1,0 +1,24 @@
+﻿account,account_name,account_type
+1010,Cash on hand (register + safe),Asset
+1020,Bank current account,Asset
+1110,Card and Bit clearing,Asset
+1300,Inventory,Asset
+1400,VAT input,Asset
+2100,Supplier payable - Sapaki,Liability
+2110,Other vendors payable,Liability
+2200,VAT output,Liability
+2210,VAT payable to tax authority (settlement),Liability
+2300,Salaries payable,Liability
+3000,Owner's equity,Equity
+4000,Sales,Revenue
+5000,Purchases - goods for resale,Cost of sales
+5100,Change in inventory,Cost of sales
+6100,Salaries (gross),Expense
+6200,Rent,Expense
+6210,Municipal tax (arnona),Expense
+6220,Electricity,Expense
+6230,Water,Expense
+6240,Insurance,Expense
+6250,POS software,Expense
+6260,Bookkeeping fees,Expense
+6300,Payment processing fees,Expense

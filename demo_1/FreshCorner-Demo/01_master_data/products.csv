@@ -1,0 +1,41 @@
+﻿sku,barcode,name_en,name_he,category,sale_unit,sale_price_ils_incl_vat,unit_cost_ils_excl_vat,case_size,shelf_capacity,par_level,shelf_life_days,storage,supplier_id
+DAI-001,7290000000015,Milk 1L,חלב 1 ליטר,Dairy,unit,6.00,4.00,12,115,456,7,Chilled,SPK
+DAI-002,7290000000022,Cottage cheese,קוטג',Dairy,unit,5.00,3.00,12,55,216,10,Chilled,SPK
+DAI-003,7290000000039,Yellow cheese 200g,גבינה צהובה 200 גרם,Dairy,unit,15.00,10.00,10,40,160,21,Chilled,SPK
+DAI-004,7290000000046,Yogurt,יוגורט,Dairy,unit,4.00,2.00,24,75,312,14,Chilled,SPK
+DAI-005,7290000000053,Butter,חמאה,Dairy,unit,10.00,6.00,10,15,50,60,Chilled,SPK
+DAI-006,7290000000060,Eggs 12-pack,ביצים 12,Dairy,unit,20.00,12.00,10,40,150,21,Chilled,SPK
+BAK-001,7290000000077,Bread,לחם,Bakery,unit,8.00,5.00,10,80,310,4,Ambient,SPK
+BAK-002,7290000000084,Challah,חלה,Bakery,unit,12.00,6.00,10,15,50,3,Ambient,SPK
+BAK-003,7290000000091,Pita 10-pack,פיתות 10,Bakery,unit,6.00,3.00,10,25,100,3,Ambient,SPK
+BAK-004,7290000000107,Rolls 6-pack,לחמניות 6,Bakery,unit,10.00,5.00,10,20,80,3,Ambient,SPK
+PRD-001,7290000000114,Cucumbers,מלפפונים,Produce,kg,10.00,5.00,10,60.000,240.000,7,Ambient,SPK
+PRD-002,7290000000121,Tomatoes,עגבניות,Produce,kg,12.00,6.00,10,60.000,230.000,5,Ambient,SPK
+PRD-003,7290000000138,Bananas,בננות,Produce,kg,8.00,4.00,10,35.000,130.000,4,Ambient,SPK
+PRD-004,7290000000145,Apples,תפוחים,Produce,kg,15.00,8.00,10,30.000,110.000,14,Ambient,SPK
+PRD-005,7290000000152,Grapes,ענבים,Produce,kg,220.00,100.00,5,5.000,20.000,4,Ambient,SPK
+PRD-006,7290000000169,Potatoes,תפוחי אדמה,Produce,kg,5.00,2.00,20,55.000,220.000,21,Ambient,SPK
+PRD-007,7290000000176,Onions,בצל,Produce,kg,6.00,3.00,20,30.000,120.000,21,Ambient,SPK
+PRD-008,7290000000183,Lemons,לימונים,Produce,kg,10.00,5.00,5,10.000,30.000,14,Ambient,SPK
+MEA-001,7290000000190,Chicken breast 1kg pack,"חזה עוף 1 ק""ג",Meat,unit,40.00,25.00,10,30,120,5,Chilled,SPK
+MEA-002,7290000000206,Ground beef 500g,בשר טחון 500 גרם,Meat,unit,30.00,20.00,10,20,80,3,Chilled,SPK
+DRY-001,7290000000213,Rice 1kg,"אורז 1 ק""ג",Dry goods,unit,10.00,6.00,10,30,120,365,Ambient,SPK
+DRY-002,7290000000220,Pasta 500g,פסטה 500 גרם,Dry goods,unit,5.00,3.00,20,55,220,365,Ambient,SPK
+DRY-003,7290000000237,Sugar 1kg,"סוכר 1 ק""ג",Dry goods,unit,5.00,3.00,10,15,60,730,Ambient,SPK
+DRY-004,7290000000244,Flour 1kg,"קמח 1 ק""ג",Dry goods,unit,5.00,3.00,10,15,50,180,Ambient,SPK
+DRY-005,7290000000251,Olive oil 1L,שמן זית 1 ליטר,Dry goods,unit,40.00,25.00,6,15,54,540,Ambient,SPK
+DRY-006,7290000000268,Tuna can,טונה,Dry goods,unit,8.00,5.00,24,50,192,730,Ambient,SPK
+DRY-007,7290000000275,Coffee 200g,קפה 200 גרם,Dry goods,unit,30.00,18.00,12,15,60,365,Ambient,SPK
+BEV-001,7290000000282,Water 1.5L,מים 1.5 ליטר,Beverages,unit,4.00,2.00,6,130,516,365,Ambient,SPK
+BEV-002,7290000000299,Cola 1.5L,קולה 1.5 ליטר,Beverages,unit,8.00,4.00,6,50,186,180,Ambient,SPK
+BEV-003,7290000000305,Orange juice 1L,מיץ תפוזים 1 ליטר,Beverages,unit,12.00,7.00,12,30,120,6,Chilled,SPK
+BEV-004,7290000000312,Beer 500ml,"בירה 500 מ""ל",Beverages,unit,10.00,5.00,24,70,288,180,Ambient,SPK
+BEV-005,7290000000329,Red wine,יין אדום,Beverages,unit,50.00,30.00,6,10,42,730,Ambient,SPK
+SNK-001,7290000000336,Chips,צ'יפס,Snacks,unit,5.00,3.00,20,50,200,120,Ambient,SPK
+SNK-002,7290000000343,Chocolate bar,שוקולד,Snacks,unit,6.00,3.00,24,50,216,270,Ambient,SPK
+SNK-003,7290000000350,Bamba,במבה,Snacks,unit,4.00,2.00,24,80,312,120,Ambient,SPK
+FRZ-001,7290000000367,Frozen pizza,פיצה קפואה,Frozen,unit,30.00,18.00,10,10,30,180,Frozen,SPK
+FRZ-002,7290000000374,Ice cream 1L,גלידה 1 ליטר,Frozen,unit,25.00,15.00,6,10,30,365,Frozen,SPK
+HOU-001,7290000000381,Toilet paper 8-pack,נייר טואלט 8,Household,unit,30.00,18.00,6,15,54,999,Ambient,SPK
+HOU-002,7290000000398,Dish soap,סבון כלים,Household,unit,10.00,6.00,12,15,60,730,Ambient,SPK
+HOU-003,7290000000404,Laundry detergent,אבקת כביסה,Household,unit,40.00,25.00,6,10,30,730,Ambient,SPK

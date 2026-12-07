@@ -1,0 +1,9 @@
+﻿report_id,period,line_code,description,amount_ils
+VAT-2611,2026-11,S1,Taxable sales (net of VAT) - Z reports,339328.88
+VAT-2611,2026-11,S2,Output VAT 18% (account 2200),61079.74
+VAT-2611,2026-11,P1,Goods purchases net - Sapaki invoices,234536.00
+VAT-2611,2026-11,P2,Input VAT on goods purchases,42216.48
+VAT-2611,2026-11,P3,Other expenses net (with VAT),30500.00
+VAT-2611,2026-11,P4,Input VAT on other expenses,5490.00
+VAT-2611,2026-11,T1,Total input VAT (account 1400),47706.48
+VAT-2611,2026-11,T2,"Net VAT payable (S2 - T1), due 2026-12-15",13373.26

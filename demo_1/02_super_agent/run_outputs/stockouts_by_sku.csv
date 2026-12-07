@@ -1,0 +1,34 @@
+sku,name,stockout_days,hours_empty,est_lost_sales_ils_incl_vat
+BAK-002,Challah,17,106.0,5808.0
+MEA-002,Ground beef 500g,18,61.5,4050.0
+MEA-001,Chicken breast 1kg pack,12,29.8,3200.0
+DAI-006,Eggs 12-pack,7,44.2,2620.0
+BAK-001,Bread,9,41.8,1824.0
+BEV-002,Cola 1.5L,14,61.5,1760.0
+BAK-003,Pita 10-pack,14,90.1,924.0
+PRD-002,Tomatoes,6,15.0,794.96
+SNK-003,Bamba,8,23.4,548.0
+DAI-002,Cottage cheese,9,28.4,525.0
+DAI-005,Butter,11,45.8,520.0
+DAI-001,Milk 1L,4,8.2,420.0
+PRD-001,Cucumbers,4,7.5,321.12
+DAI-004,Yogurt,4,10.3,256.0
+BAK-004,Rolls 6-pack,13,18.0,250.0
+SNK-001,Chips,4,13.0,240.0
+BEV-001,Water 1.5L,6,7.2,236.0
+BEV-003,Orange juice 1L,6,8.6,216.0
+PRD-003,Bananas,4,11.8,215.06
+DRY-006,Tuna can,5,7.8,208.0
+DAI-003,Yellow cheese 200g,4,3.9,165.0
+DRY-007,Coffee 200g,3,5.8,150.0
+HOU-001,Toilet paper 8-pack,6,6.7,150.0
+PRD-005,Grapes,4,2.3,102.08
+DRY-002,Pasta 500g,2,4.7,95.0
+HOU-002,Dish soap,4,8.6,90.0
+DRY-003,Sugar 1kg,5,17.3,85.0
+PRD-006,Potatoes,4,4.5,67.76
+SNK-002,Chocolate bar,4,2.6,54.0
+DRY-004,Flour 1kg,2,7.8,35.0
+DRY-001,Rice 1kg,2,1.9,30.0
+FRZ-001,Frozen pizza,3,1.9,30.0
+HOU-003,Laundry detergent,2,0.2,0.0

@@ -1,0 +1,10 @@
+﻿vendor_id,name_en,name_he,role,payment_terms,notes
+SPK,Sapaki Ltd,"ספקי בע""מ",Goods supplier (all 40 SKUs),End of month + 30 days,Deliveries Mon & Thu 07:00 after orders Sun & Wed
+V-RENT,Yeruham Properties Ltd,"ירוחם נכסים בע""מ",Landlord,1st of month,Monthly rent
+V-MUNI,Tel Aviv-Yafo Municipality,עיריית תל אביב-יפו,Municipal tax (arnona),10th of month,Bimonthly in reality; billed monthly here
+V-POWER,City Power Co. (fictional),חברת חשמל עירונית (בדיוני),Electricity,7 days,Monthly bill
+V-WATER,City Water Co. (fictional),תאגיד מים עירוני (בדיוני),Water,7 days,Monthly bill
+V-INS,SafeShop Insurance (fictional),ספשופ ביטוח (בדיוני),Shop insurance,Direct debit 2nd of month,Monthly premium
+V-POS,KupaSoft Ltd (fictional),קופהסופט (בדיוני),POS / cash register software,Direct debit 2nd of month,Monthly subscription
+V-NILI,Nili - Bookkeeping Services,נילי - הנהלת חשבונות,External bookkeeper,10th of next month,"Monthly fee; keeps journal, payroll, VAT report"
+V-PSP,PayLine Processing (fictional),פיילין סליקה (בדיוני),Card + Bit payment processing,Direct debit last day of month,"0.7% of card + Bit sales, no VAT"

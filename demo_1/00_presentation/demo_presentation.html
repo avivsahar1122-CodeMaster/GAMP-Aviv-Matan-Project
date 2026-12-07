@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAMP Demo 1 – FreshCorner</title>
+<style>
+:root{
+  --bg:#f7f5f0; --paper:#ffffff; --ink:#1f2a24; --muted:#5d6b63; --line:#e4e0d6;
+  --accent:#2f7d5b; --accent-soft:#e3f1ea; --warm:#d9822b; --warm-soft:#fbeedd; --red:#c4523e; --red-soft:#f8e3de;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+nav{position:sticky;top:0;z-index:10;background:rgba(247,245,240,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+nav b{margin-right:12px;color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:4px 10px;border-radius:99px}
+nav a:hover{background:var(--accent-soft);color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.hero{padding:64px 0 40px}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:44px;line-height:1.15;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
+h3{font-size:19px;margin:28px 0 10px}
+.lead{font-size:19px;color:var(--muted);max-width:760px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.sub{color:var(--muted);margin:0 0 26px;max-width:780px}
+.num{display:inline-block;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:30px;font-size:15px;font-weight:700;margin-right:10px;vertical-align:4px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.g2,.g3,.g4{grid-template-columns:1fr}h1{font-size:34px}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card h4{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.stat .v{font-size:30px;font-weight:750;letter-spacing:-.02em}
+.stat .l{color:var(--muted);font-size:14px}
+.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px}
+@media(max-width:820px){.journey{grid-template-columns:1fr 1fr}}
+.step{position:relative;padding:18px 18px 18px 0}
+.step .dot{width:14px;height:14px;border-radius:50%;background:var(--accent);margin-bottom:10px;box-shadow:0 0 0 5px var(--accent-soft)}
+.step.next .dot{background:#fff;border:2px dashed var(--accent);box-shadow:none}
+.step h4{margin:0 0 4px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.people .card h4 span{font-weight:400;color:var(--muted);font-size:14px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.cats{grid-template-columns:1fr}}
+.cat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.cat h4{margin:0 0 6px;font-size:15px;display:flex;justify-content:space-between}
+.cat h4 span{background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:0 9px;font-size:13px}
+.cat ul{margin:0;padding:0;list-style:none;font-size:14px}
+.cat li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:3px 0}
+.cat li:last-child{border:0}
+.cat em{font-style:normal;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1eee6;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.routine li{margin:6px 0}
+.flow{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 6px}
+.flow span{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.flow i{align-self:center;color:var(--muted);font-style:normal}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 18px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .tag{font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:99px;padding:2px 9px;margin-right:10px}
+details p{margin:0 0 14px;color:var(--muted)}
+.callout{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.callout.warm{border-color:var(--warm);background:var(--warm-soft)}
+.big-compare{display:grid;gap:10px;margin:8px 0 4px}
+.bc{display:grid;grid-template-columns:170px 1fr 120px;align-items:center;gap:12px}
+.bc .t{height:30px;background:#efebe2;border-radius:8px;overflow:hidden}
+.bc .f{height:100%;border-radius:8px}
+.bc .f.r{background:var(--red)} .bc .f.g{background:var(--warm)}
+.bc b{text-align:right}
+.brow{display:grid;grid-template-columns:200px 1fr 100px;gap:12px;align-items:center;margin:7px 0;font-size:14px}
+.btrack{height:16px;background:#efebe2;border-radius:6px;overflow:hidden}
+.bar{display:block;height:100%;background:#9bbfae;border-radius:6px}
+.bar.accent{background:var(--red)}
+.bval{text-align:right;font-variant-numeric:tabular-nums}
+.chart{display:flex;align-items:flex-end;gap:5px;height:190px;padding:10px 4px 0;border-bottom:1px solid var(--line)}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.cbar{width:100%;background:#9bbfae;border-radius:5px 5px 0 0}
+.col.alone .cbar{background:var(--warm)}
+.clab{font-size:11px;color:var(--muted);margin-top:4px}
+.legend{font-size:13px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin:0 5px -1px 12px}
+.contra .card{border-top:4px solid var(--warm)}
+.contra .said{font-style:italic}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px}
+.b-ok{background:var(--accent-soft);color:var(--accent)} .b-hold{background:var(--warm-soft);color:#9a5714} .b-open{background:var(--red-soft);color:var(--red)}
+.agent h4{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.agent dl{margin:10px 0 0;font-size:14px}
+.agent dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
+.agent dd{margin:2px 0 0}
+.dialog{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.dialog p{margin:8px 0}
+.dialog .sa b{color:var(--accent)} .dialog .gm b{color:#9a5714}
+.takeaways li{margin:8px 0}
+@media(max-width:600px){.brow{grid-template-columns:105px 1fr 78px;gap:8px}.bc{grid-template-columns:105px 1fr 82px;gap:8px}.chart{gap:2px}.clab{font-size:9px}nav .in{padding:8px 12px}.wrap{padding:0 16px}}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+code{background:#efebe2;border-radius:5px;padding:1px 6px;font-size:13px}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>GAMP · Demo 1</b>
+<a href="#intro">What we did</a><a href="#business">The business</a><a href="#process">The super-agent</a><a href="#findings">Findings</a><a href="#agents">Automations &amp; agents</a><a href="#meeting">Work meeting</a><a href="#summary">Summary</a></div></nav>
+
+<div class="wrap">
+<header class="hero">
+  <div class="kicker">GAMP – Aviv &amp; Matan Project · Mentor meeting, December 21, 2026</div>
+  <h1>From a business's everyday paperwork<br>to helper agents that run it better</h1>
+  <p class="lead">We built a fictional supermarket with a full month of documents, let a super-agent learn it, and followed it from the first question to approved helper agents and open tasks.</p>
+  <div class="grid g4" style="margin-top:28px">
+    <div class="card stat"><div class="v">1 month</div><div class="l">of routine documents, November 2026</div></div>
+    <div class="card stat"><div class="v">5,669</div><div class="l">receipts, all traceable to the books</div></div>
+    <div class="card stat"><div class="v">10</div><div class="l">questions to the owner</div></div>
+    <div class="card stat"><div class="v">3</div><div class="l">helper agents proposed</div></div>
+  </div>
+</header>
+
+<section id="intro">
+  <h2><span class="num">1</span>What we did</h2>
+  <p class="sub">To show the GAMP idea – a super-agent that learns a business and creates specialized agents – we needed a business to learn. Instead of slides, we built one.</p>
+  <div class="journey">
+    <div class="step"><div class="dot"></div><h4>Build a demo business</h4><p>A fictional neighborhood supermarket with a month of ordinary documents: receipts, orders, stock, payroll, books.</p></div>
+    <div class="step"><div class="dot"></div><h4>Let the super-agent learn it</h4><p>It reads the documents, interviews the owner and maps how the business works.</p></div>
+    <div class="step"><div class="dot"></div><h4>Work meeting with the manager</h4><p>It presents findings and agents; the manager decides; open gaps are documented.</p></div>
+    <div class="step next"><div class="dot"></div><h4>Next: solve a gap</h4><p>Take one open gap (a landing page) from task to finished result.</p></div>
+  </div>
+  <div class="callout"><b>Two design choices.</b> The business is deliberately <b>ordinary</b>: it runs on simple rules of thumb, so problems emerge naturally instead of being scripted. And names and prices are deliberately <b>simple</b> (grapes 220 ₪/kg): the goal is to prove the idea and check results exactly, not realism.</div>
+</section>
+
+<section id="business">
+  <h2><span class="num">2</span>The business: FreshCorner</h2>
+  <p class="sub">An independent neighborhood supermarket at Rabenu Yeruham St 2, Tel Aviv-Yafo. ~300 m² floor, ~60 m² back room, one cash register, one supplier (Sapaki). Open Sun–Thu 07:00–23:00, Fri 07:00–15:00.</p>
+
+  <h3>The people</h3>
+  <div class="grid g4 people">
+    <div class="card"><h4>George <span>· manager</span></h4><p>Sun–Thu 08:00–17:00. Orders stock, deposits cash, pays bills.</p></div>
+    <div class="card"><h4>Matan <span>· permanent</span></h4><p>Every opening hour. Opens, closes, cashier, deliveries, shelves.</p></div>
+    <div class="card"><h4>Aviv <span>· part-time</span></h4><p>2 shifts a week (Thu evening, Fri), 50 ₪/hour. Cashier.</p></div>
+    <div class="card"><h4>Nili <span>· bookkeeper</span></h4><p>External, monthly. Journal, payroll, VAT, monthly summary.</p></div>
+  </div>
+
+  <h3>40 products in 9 categories</h3>
+  <div class="cats">
+<div class="cat"><h4>Dairy <span>6</span></h4><ul><li>Milk 1L <em>6 ₪</em></li><li>Cottage cheese <em>5 ₪</em></li><li>Yellow cheese 200g <em>15 ₪</em></li><li>Yogurt <em>4 ₪</em></li><li>Butter <em>10 ₪</em></li><li>Eggs 12-pack <em>20 ₪</em></li></ul></div>
+<div class="cat"><h4>Bakery <span>4</span></h4><ul><li>Bread <em>8 ₪</em></li><li>Challah <em>12 ₪</em></li><li>Pita 10-pack <em>6 ₪</em></li><li>Rolls 6-pack <em>10 ₪</em></li></ul></div>
+<div class="cat"><h4>Produce <span>8</span></h4><ul><li>Cucumbers <em>10 ₪/kg</em></li><li>Tomatoes <em>12 ₪/kg</em></li><li>Bananas <em>8 ₪/kg</em></li><li>Apples <em>15 ₪/kg</em></li><li>Grapes <em>220 ₪/kg</em></li><li>Potatoes <em>5 ₪/kg</em></li><li>Onions <em>6 ₪/kg</em></li><li>Lemons <em>10 ₪/kg</em></li></ul></div>
+<div class="cat"><h4>Meat <span>2</span></h4><ul><li>Chicken breast 1kg pack <em>40 ₪</em></li><li>Ground beef 500g <em>30 ₪</em></li></ul></div>
+<div class="cat"><h4>Dry goods <span>7</span></h4><ul><li>Rice 1kg <em>10 ₪</em></li><li>Pasta 500g <em>5 ₪</em></li><li>Sugar 1kg <em>5 ₪</em></li><li>Flour 1kg <em>5 ₪</em></li><li>Olive oil 1L <em>40 ₪</em></li><li>Tuna can <em>8 ₪</em></li><li>Coffee 200g <em>30 ₪</em></li></ul></div>
+<div class="cat"><h4>Beverages <span>5</span></h4><ul><li>Water 1.5L <em>4 ₪</em></li><li>Cola 1.5L <em>8 ₪</em></li><li>Orange juice 1L <em>12 ₪</em></li><li>Beer 500ml <em>10 ₪</em></li><li>Red wine <em>50 ₪</em></li></ul></div>
+<div class="cat"><h4>Snacks <span>3</span></h4><ul><li>Chips <em>5 ₪</em></li><li>Chocolate bar <em>6 ₪</em></li><li>Bamba <em>4 ₪</em></li></ul></div>
+<div class="cat"><h4>Frozen <span>2</span></h4><ul><li>Frozen pizza <em>30 ₪</em></li><li>Ice cream 1L <em>25 ₪</em></li></ul></div>
+<div class="cat"><h4>Household <span>3</span></h4><ul><li>Toilet paper 8-pack <em>30 ₪</em></li><li>Dish soap <em>10 ₪</em></li><li>Laundry detergent <em>40 ₪</em></li></ul></div>
+  </div>
+
+  <h3>How a normal week runs</h3>
+  <div class="grid g2">
+    <div class="card routine"><ul style="margin:0;padding-left:18px">
+      <li><b>Sun &amp; Wed 08:30</b> – George orders "up to the usual level" (≈ 4 days of sales).</li>
+      <li><b>Mon &amp; Thu 07:00</b> – Sapaki delivers into the back room.</li>
+      <li><b>Twice a day</b> – shelves are refilled from the back room.</li>
+      <li><b>Every closing</b> – expired goods are logged, the register prints a Z report.</li>
+      <li><b>Month end</b> – stock count, payroll, VAT, monthly summary.</li>
+    </ul></div>
+    <div class="card"><h4>November 2026 in numbers</h4>
+      <table style="border:0;margin-top:6px"><tbody>
+        <tr><td>Sales incl. VAT</td><td style="text-align:right">400,409 ₪</td></tr>
+        <tr><td>Sales excl. VAT</td><td style="text-align:right">339,329 ₪</td></tr>
+        <tr><td>Gross margin</td><td style="text-align:right">32.6%</td></tr>
+        <tr><td>Payroll (gross)</td><td style="text-align:right">32,600 ₪</td></tr>
+        <tr><td>Average receipt</td><td style="text-align:right">70.63 ₪</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <h3>Every number is traceable</h3>
+  <div class="flow"><span>Receipt</span><i>→</i><span>Daily Z report</span><i>→</i><span>Bookkeeping journal</span><i>→</i><span>Bank statement</span></div>
+  <div class="flow"><span>Purchase order</span><i>→</i><span>Delivery note</span><i>→</i><span>Supplier invoice</span><i>→</i><span>Stock movement</span><i>→</i><span>Payment</span></div>
+  <p class="sub" style="margin-top:12px">An automated check confirms that all documents agree with each other (24/24 checks pass), and the whole month can be regenerated exactly. A hidden "ground truth" (lost sales, missing goods) is kept aside and never shown to the super-agent, so we can later measure what it really discovered.</p>
+</section>
+
+<section id="process">
+  <h2><span class="num">3</span>What the super-agent did</h2>
+  <p class="sub">A short run, about 5–10 minutes of reading, questions and analysis. Every finding cites the file it comes from, is tagged by source (data / owner / external research) and has a confidence level.</p>
+  <div class="grid g3">
+    <div class="card"><h4>1 · Read the documents</h4><p>Computed the basic KPIs with a small script: sales by day and hour, waste, short deliveries, stock count, staffing vs load, empty shelves.</p></div>
+    <div class="card"><h4>2 · Interview the owner</h4><p>Asked only what the data could not answer – 10 questions, highest uncertainty first. The owner was played from a persona written before the interview.</p></div>
+    <div class="card"><h4>3 · Check the market</h4><p>Two quick web searches on neighborhood grocery stores in Tel Aviv and delivery competition.</p></div>
+    <div class="card"><h4>4 · Map processes &amp; baseline</h4><p>Ordering, receiving, shelves, checkout, shifts and bookkeeping – each with its trigger, owner and rule of thumb.</p></div>
+    <div class="card"><h4>5 · Prioritize &amp; design agents</h4><p>Ranked automations by saving vs difficulty, and wrote a spec per helper agent: inputs, outputs, schedule, approvals.</p></div>
+    <div class="card"><h4>6 · Validate with the owner</h4><p>Showed the findings; each one was confirmed, corrected or postponed.</p></div>
+  </div>
+
+  <h3>The questions it asked – and what the owner answered</h3>
+  <p class="sub" style="margin-bottom:12px">Click a question to see the owner's answer.</p>
+  <details><summary><span class="tag">Goals</span>If this works, what changes for you in 3 months?</summary><p>"Less running around. I want to go home at five and not get calls from Matan that something ran out. And make a bit more money."</p></details>
+  <details><summary><span class="tag">Time</span>Which tasks eat most of your week?</summary><p>"Ordering – walking the shelves Sunday and Wednesday, an hour each time. Restocking at three. The bank twice a week. Papers for Nili."</p></details>
+  <details><summary><span class="tag">Pain</span>What goes wrong most often?</summary><p>"Things run out sometimes. Challah on Friday, meat, eggs lately. Mostly it's Sapaki – they don't bring everything I order."</p></details>
+  <details><summary><span class="tag">Rules</span>How do you decide how much to order?</summary><p>"A number per product, the usual level, about four days. I order the difference. I don't change it for Friday."</p></details>
+  <details><summary><span class="tag">Sunday</span>The data shows Sunday sales are the lowest of the week. Why?</summary><p>"Sunday is quiet. People did their big shopping Friday, fewer people come in."</p></details>
+  <details><summary><span class="tag">Waste</span>How do you see expired goods?</summary><p>"Normal. Bread, a bit of meat, sometimes grapes. A few hundred shekels a month."</p></details>
+  <details><summary><span class="tag">People</span>Matan works every opening hour. By choice? Is there a backup?</summary><p>"He wants the hours. If he's sick I close myself. No real backup – Aviv asked for more shifts."</p></details>
+  <details><summary><span class="tag">Limits</span>What would you let an agent do without asking you?</summary><p>"Prepare the order, count, make reports, remind me. Sending the order – only after I look. Payments and prices – only me."</p></details>
+  <details><summary><span class="tag">Details</span>The documents have no phone, email, website or VAT number. What are they?</summary><p>"Phone and email I'll give you. No website, no Instagram. The VAT number – Nili has it."</p></details>
+  <details><summary><span class="tag">Customers</span>Do customers ask for delivery or things you don't stock?</summary><p>"Older people ask if we deliver – we don't. The Wolt shops nearby take the young people in the evening."</p></details>
+</section>
+
+<section id="findings">
+  <h2><span class="num">4</span>What it found</h2>
+  <p class="sub">Five conclusions about the business, all from the November documents.</p>
+
+  <h3>① Empty shelves cost far more than waste</h3>
+  <div class="card">
+    <div class="big-compare">
+      <div class="bc"><span>Est. lost sales (empty shelf)</span><span class="t"><span class="f r" style="display:block;width:100.0%"></span></span><b>25,990 ₪</b></div>
+      <div class="bc"><span>Expired goods (waste)</span><span class="t"><span class="f g" style="display:block;width:6.8%"></span></span><b>1,776 ₪</b></div>
+    </div>
+    <p style="margin-top:10px">About <b>15×</b> more. 220 product-days with an empty shelf, 33 of 40 products affected. Lost sales are an estimate (medium confidence).</p>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h4>② The main cause is ordering, not the supplier</h4>
+<div class="brow"><span class="blabel">Order too small</span><span class="btrack"><span class="bar accent" style="width:100.0%"></span></span><span class="bval">13,895 ₪</span></div>
+<div class="brow"><span class="blabel">Shelf empty, stock in back room</span><span class="btrack"><span class="bar" style="width:44.4%"></span></span><span class="bval">6,170 ₪</span></div>
+<div class="brow"><span class="blabel">Supplier short delivery</span><span class="btrack"><span class="bar" style="width:42.6%"></span></span><span class="bval">5,925 ₪</span></div>
+      <p style="margin-top:8px">Sapaki delivered 98% of what was ordered.</p></div>
+    <div class="card"><h4>③ Sunday and Friday carry the losses</h4>
+<div class="brow"><span class="blabel">Sun</span><span class="btrack"><span class="bar accent" style="width:100.0%"></span></span><span class="bval">12,053 ₪</span></div>
+<div class="brow"><span class="blabel">Mon</span><span class="btrack"><span class="bar" style="width:3.2%"></span></span><span class="bval">380 ₪</span></div>
+<div class="brow"><span class="blabel">Tue</span><span class="btrack"><span class="bar" style="width:4.6%"></span></span><span class="bval">554 ₪</span></div>
+<div class="brow"><span class="blabel">Wed</span><span class="btrack"><span class="bar" style="width:25.4%"></span></span><span class="bval">3,067 ₪</span></div>
+<div class="brow"><span class="blabel">Thu</span><span class="btrack"><span class="bar" style="width:2.6%"></span></span><span class="bval">317 ₪</span></div>
+<div class="brow"><span class="blabel">Fri</span><span class="btrack"><span class="bar accent" style="width:79.8%"></span></span><span class="bval">9,620 ₪</span></div>
+      <p style="margin-top:8px">Sunday has as many customers as Mon–Wed, but the average receipt is 59.05 ₪ vs 73.58 / 76.45 / 71.17 ₪. The Wednesday order has to last Thu, Fri and Sun.</p></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h4>④ Biggest losses by product</h4>
+<div class="brow"><span class="blabel">Challah</span><span class="btrack"><span class="bar" style="width:100.0%"></span></span><span class="bval">5,808 ₪</span></div>
+<div class="brow"><span class="blabel">Ground beef 500g</span><span class="btrack"><span class="bar" style="width:69.7%"></span></span><span class="bval">4,050 ₪</span></div>
+<div class="brow"><span class="blabel">Chicken breast 1kg pack</span><span class="btrack"><span class="bar" style="width:55.1%"></span></span><span class="bval">3,200 ₪</span></div>
+<div class="brow"><span class="blabel">Eggs 12-pack</span><span class="btrack"><span class="bar" style="width:45.1%"></span></span><span class="bval">2,620 ₪</span></div>
+<div class="brow"><span class="blabel">Bread</span><span class="btrack"><span class="bar" style="width:31.4%"></span></span><span class="bval">1,824 ₪</span></div>
+      <p style="margin-top:8px">Challah is both thrown away early in the week and sold out by ~08:00 on Fridays.</p></div>
+    <div class="card"><h4>⑤ One person carries the store – beyond the legal limit</h4>
+      <div class="chart">
+<div class="col alone" title="07:00: 8.3 receipts/h, 1 on site"><span class="cbar" style="height:37.2%"></span><span class="clab">07</span></div>
+<div class="col" title="08:00: 11.9 receipts/h, 2 on site"><span class="cbar" style="height:53.1%"></span><span class="clab">08</span></div>
+<div class="col" title="09:00: 9.1 receipts/h, 2 on site"><span class="cbar" style="height:40.5%"></span><span class="clab">09</span></div>
+<div class="col" title="10:00: 7.6 receipts/h, 2 on site"><span class="cbar" style="height:33.7%"></span><span class="clab">10</span></div>
+<div class="col" title="11:00: 8.3 receipts/h, 2 on site"><span class="cbar" style="height:36.9%"></span><span class="clab">11</span></div>
+<div class="col" title="12:00: 11.8 receipts/h, 2 on site"><span class="cbar" style="height:52.6%"></span><span class="clab">12</span></div>
+<div class="col" title="13:00: 12.1 receipts/h, 2 on site"><span class="cbar" style="height:54.0%"></span><span class="clab">13</span></div>
+<div class="col" title="14:00: 10.9 receipts/h, 2 on site"><span class="cbar" style="height:48.6%"></span><span class="clab">14</span></div>
+<div class="col" title="15:00: 9.8 receipts/h, 2 on site"><span class="cbar" style="height:43.7%"></span><span class="clab">15</span></div>
+<div class="col" title="16:00: 11.6 receipts/h, 2 on site"><span class="cbar" style="height:51.4%"></span><span class="clab">16</span></div>
+<div class="col alone" title="17:00: 17.5 receipts/h, 1 on site"><span class="cbar" style="height:77.8%"></span><span class="clab">17</span></div>
+<div class="col alone" title="18:00: 20.2 receipts/h, 1 on site"><span class="cbar" style="height:90.1%"></span><span class="clab">18</span></div>
+<div class="col alone" title="19:00: 22.4 receipts/h, 1 on site"><span class="cbar" style="height:100.0%"></span><span class="clab">19</span></div>
+<div class="col alone" title="20:00: 19.4 receipts/h, 1 on site"><span class="cbar" style="height:86.3%"></span><span class="clab">20</span></div>
+<div class="col alone" title="21:00: 11.1 receipts/h, 1 on site"><span class="cbar" style="height:49.7%"></span><span class="clab">21</span></div>
+<div class="col alone" title="22:00: 5.5 receipts/h, 1 on site"><span class="cbar" style="height:24.3%"></span><span class="clab">22</span></div>
+      </div>
+      <div class="legend">Average receipts per hour, Sun–Wed <i style="background:var(--warm)"></i>one person on site <i style="background:#9bbfae"></i>two people</div>
+      <p style="margin-top:10px">The evening rush is handled by Matan alone. He worked <b>385 hours</b> in November, more than 12 hours on 22 days, with no overtime premium in payroll.</p></div>
+  </div>
+
+  <h3>Where the owner was wrong – and the data showed it</h3>
+  <div class="grid g3 contra">
+    <div class="card"><p class="said">"Things run out because Sapaki doesn't deliver everything."</p><p style="margin-top:8px;color:var(--ink)"><b>Data:</b> short deliveries explain less than a quarter of the loss; most comes from orders that are too small.</p></div>
+    <div class="card"><p class="said">"Sunday is quiet – fewer people come."</p><p style="margin-top:8px;color:var(--ink)"><b>Data:</b> the same number of customers come, but the shelves are emptier. Sunday is empty-shelved, not quiet.</p></div>
+    <div class="card" style="border-top-color:var(--accent)"><p class="said">"Waste is normal, a few hundred shekels."</p><p style="margin-top:8px;color:var(--ink)"><b>Data:</b> the owner is right – waste is small. The super-agent only added a timing issue (challah).</p></div>
+  </div>
+</section>
+
+<section id="agents">
+  <h2><span class="num">5</span>Proposed automations and helper agents</h2>
+  <table>
+    <thead><tr><th>#</th><th>Automation</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Day-aware ordering; automatic re-order of short deliveries</td><td>The biggest share of lost sales; ~2 h/week of the manager's time</td></tr>
+      <tr><td>2</td><td>Refill plan (extra Friday 08:00 challah refill, refill before the evening rush)</td><td>Cheap fix for the "stock in the back room" losses</td></tr>
+      <tr><td>3</td><td>Legal shift plan matched to busy hours</td><td>Removes legal exposure; costs money, so it's the owner's call</td></tr>
+      <tr><td>4</td><td>Weekly one-page owner report and due-date reminders</td><td>Less paperwork, earlier warnings</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Three helper agents</h3>
+  <div class="grid g3">
+    <div class="card agent"><h4>Ordering &amp; Inventory <span class="badge b-ok">Approved – pilot</span></h4>
+      <dl><dt>Does</dt><dd>Draft orders twice a week, refill lists, short-delivery alerts</dd>
+      <dt>Reads</dt><dd>Products, stock movements, receipts, delivery notes, waste log</dd>
+      <dt>Needs approval for</dt><dd>Sending any order to the supplier</dd>
+      <dt>Success metric</dt><dd>Fewer empty-shelf days, waste not higher</dd></dl></div>
+    <div class="card agent"><h4>Staffing &amp; Shift <span class="badge b-hold">On hold</span></h4>
+      <dl><dt>Does</dt><dd>A legal weekly schedule matched to load; hours alerts</dd>
+      <dt>Reads</dt><dd>Timesheets, receipts by hour, employees</dd>
+      <dt>Needs approval for</dt><dd>Publishing the schedule; any extra cost</dd>
+      <dt>Success metric</dt><dd>No day over 12 hours</dd></dl></div>
+    <div class="card agent"><h4>Bookkeeping &amp; Reporting <span class="badge b-ok">Approved</span></h4>
+      <dl><dt>Does</dt><dd>Weekly KPI report; reminders (salaries, VAT, supplier)</dd>
+      <dt>Reads</dt><dd>Z reports, deposits, bank, invoices, waste, stock count</dd>
+      <dt>Needs approval for</dt><dd>Nothing – read and report only, never pays</dd>
+      <dt>Success metric</dt><dd>Fewer paperwork hours, no missed due dates</dd></dl></div>
+  </div>
+  <div class="callout warm"><b>Human in the loop.</b> The owner set the boundaries himself in the interview: agents prepare, count, report and remind; ordering needs his approval; payments, prices and messages to customers stay with him.</div>
+</section>
+
+<section id="meeting">
+  <h2><span class="num">6</span>Work meeting: the manager and the super-agent</h2>
+  <p class="sub">A simulated meeting on December 10. The super-agent presented its findings and agents; the manager decided.</p>
+  <div class="dialog">
+    <p class="sa"><b>Super-agent:</b> Running out costs you much more than waste – about 26,000 ₪ in lost sales against 1,776 ₪ of expired goods. Most of it comes from orders that are too small, not from Sapaki.</p>
+    <p class="gm"><b>George:</b> Except eggs and pita. That's Sapaki.</p>
+    <p class="sa"><b>Super-agent:</b> Agreed, those match the short delivery notes. I'd like an ordering agent that prepares a draft order for each delivery day. You approve before anything is sent.</p>
+    <p class="gm"><b>George:</b> Nothing goes out without me. And Matan – I'm not changing his hours before Nili tells me what it costs.</p>
+    <p class="gm"><b>George:</b> One more thing: people ask if we deliver, and if they Google us there's nothing. Can you do something about that?</p>
+    <p class="sa"><b>Super-agent:</b> Yes – a simple landing page with address, hours and phone, built from what I already know. You approve it before it goes live.</p>
+  </div>
+
+  <div class="grid g2" style="margin-top:18px">
+    <div><h3 style="margin-top:0">Decisions</h3>
+      <table><tbody>
+        <tr><td>Ordering agent approved as a pilot, every order approved by George</td></tr>
+        <tr><td>Reporting agent approved (read and report only)</td></tr>
+        <tr><td>Staffing agent on hold until Nili estimates the cost</td></tr>
+        <tr><td>Extra challah refill on Fridays at 08:00</td></tr>
+        <tr><td>Super-agent to build a landing page; George approves before it goes live</td></tr>
+      </tbody></table></div>
+    <div><h3 style="margin-top:0">Open gaps</h3>
+      <table><tbody>
+        <tr><td>No web presence – landing page requested</td><td><span class="badge b-open">Open</span></td></tr>
+        <tr><td>Missing VAT number, supplier contact, bookkeeper's email</td><td><span class="badge b-open">Open</span></td></tr>
+        <tr><td>How George approves orders (WhatsApp, email…)</td><td><span class="badge b-open">Open</span></td></tr>
+        <tr><td>Decision on Matan's hours, waiting for Nili</td><td><span class="badge b-open">Open</span></td></tr>
+        <tr><td>2-week "item missing" test to measure lost sales directly</td><td><span class="badge b-open">Open</span></td></tr>
+        <tr><td>Food safety and power-outage risks not checked</td><td><span class="badge b-open">Open</span></td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+
+<section id="summary">
+  <h2><span class="num">7</span>What we saw – and what's next</h2>
+  <div class="grid g2">
+    <div class="card"><h4>What this demo showed</h4><ul class="takeaways" style="padding-left:18px;margin:8px 0 0">
+      <li>A super-agent can learn a business from its ordinary documents plus a short interview.</li>
+      <li>It finds problems the owner can't see – and corrects the owner's beliefs with evidence.</li>
+      <li>Asking only what the data can't answer keeps the interview short (10 questions).</li>
+      <li>It turns findings into concrete agents with clear inputs, outputs and approval rules.</li>
+      <li>The owner stays in control: he sets the boundaries and approves each agent.</li>
+    </ul></div>
+    <div class="card"><h4>What we can do next</h4><ul class="takeaways" style="padding-left:18px;margin:8px 0 0">
+      <li>Solve one open gap end to end: the landing page, from meeting to finished page.</li>
+      <li>Score the super-agent against the hidden ground truth: what it found and what it missed.</li>
+      <li>Run the ordering agent on the same month and measure fewer empty shelves.</li>
+      <li>Run the same process on a second business (a coffee shop) to show it generalizes.</li>
+      <li>Define how the helper agents talk to each other and to the owner.</li>
+    </ul></div>
+  </div>
+  <div class="callout" style="margin-top:22px"><b>Limits of this run.</b> The owner's answers are simulated from a persona; lost sales are an estimate; market and labor-law facts rest on a few secondary sources.</div>
+</section>
+</div>
+
+<footer><div class="wrap">GAMP – Aviv Sahar &amp; Matan Guetta · Mentor: George Kour · Demo 1, FreshCorner (fictional).<br>
+Source files: <code>FreshCorner-Demo/</code> (business documents) · <code>02_super_agent/characterization.md</code> (full run log) · <code>02_super_agent/run_outputs/</code> (analysis, interview, meeting transcript).</div></footer>
+</body>
+</html>

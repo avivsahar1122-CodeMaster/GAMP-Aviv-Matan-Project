@@ -1,0 +1,4 @@
+﻿employee_id,name_en,name_he,role,pay_type,monthly_salary_ils,hourly_rate_ils,regular_schedule,main_duties
+E01,George,ג'ורג',Manager,Monthly salary,14000.00,,Sun-Thu 08:00-17:00,"Orders goods, deposits cash, pays bills, month-end count"
+E02,Matan,מתן,Permanent employee,Hourly,,40.00,"Sun-Thu 07:00-23:00, Fri 07:00-15:00","Opens/closes store, receives deliveries, restocks, cashier when Aviv is off, waste check, Z report"
+E03,Aviv,אביב,Employee (part-time),Hourly,,50.00,"Thu 15:00-23:00, Fri 07:00-15:00","Cashier during his shifts, Z report at close of his shifts"

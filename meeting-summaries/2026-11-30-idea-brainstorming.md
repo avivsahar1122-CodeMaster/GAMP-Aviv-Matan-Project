@@ -31,4 +31,4 @@ A brainstorming session on the project idea. We presented our initial concept an
 | *(Optional)* Simulate a business and build a product prototype | Aviv & Matan | Next meeting |
 
 ## Next Meeting
-**Monday, December 14, 2026, 16:00**
+**Monday, December 21, 2026, 16:00** *(postponed from December 14)*

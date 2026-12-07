@@ -1,0 +1,7 @@
+sku,name,category,qty_wasted,value_at_cost_ils,pct_of_delivered_qty,waste_ids
+PRD-005,Grapes,Produce,7.025,702.5,5.4,WST-261109;WST-261116;WST-261130
+MEA-002,Ground beef 500g,Meat,20.0,400.0,3.8,WST-261101;WST-261112
+BAK-004,Rolls 6-pack,Bakery,66.0,330.0,11.8,WST-261101;WST-261108;WST-261115;WST-261122;WST-261129
+BAK-002,Challah,Bakery,45.0,270.0,12.2,WST-261101;WST-261112;WST-261126
+BAK-003,Pita 10-pack,Bakery,17.0,51.0,2.9,WST-261101
+PRD-003,Bananas,Produce,5.625,22.5,0.6,WST-261102

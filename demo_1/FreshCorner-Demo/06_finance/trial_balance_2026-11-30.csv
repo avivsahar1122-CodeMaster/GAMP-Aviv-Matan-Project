@@ -1,0 +1,25 @@
+﻿report_id,account,account_name,account_type,total_debit_ils,total_credit_ils,balance_debit_ils,balance_credit_ils
+TB-2611,1010,Cash on hand (register + safe),Asset,140401.12,132642.43,7758.69,0.00
+TB-2611,1020,Bank current account,Asset,507104.13,357609.05,149495.08,0.00
+TB-2611,1110,Card and Bit clearing,Asset,304507.50,294461.70,10045.80,0.00
+TB-2611,1300,Inventory,Asset,22941.73,0.00,22941.73,0.00
+TB-2611,1400,VAT input,Asset,47706.48,0.00,47706.48,0.00
+TB-2611,2100,Supplier payable - Sapaki,Liability,275000.00,551752.48,0.00,276752.48
+TB-2611,2110,Other vendors payable,Liability,35569.05,37929.05,0.00,2360.00
+TB-2611,2200,VAT output,Liability,0.00,61079.74,0.00,61079.74
+TB-2611,2210,VAT payable to tax authority (settlement),Liability,14000.00,14000.00,0.00,0.00
+TB-2611,2300,Salaries payable,Liability,33040.00,65640.00,0.00,32600.00
+TB-2611,3000,Owner's equity,Equity,180370.00,0.00,180370.00,0.00
+TB-2611,4000,Sales,Revenue,0.00,339328.88,0.00,339328.88
+TB-2611,5000,Purchases - goods for resale,Cost of sales,234536.00,0.00,234536.00,0.00
+TB-2611,5100,Change in inventory,Cost of sales,0.00,5771.73,0.00,5771.73
+TB-2611,6100,Salaries (gross),Expense,32600.00,0.00,32600.00,0.00
+TB-2611,6200,Rent,Expense,20000.00,0.00,20000.00,0.00
+TB-2611,6210,Municipal tax (arnona),Expense,4000.00,0.00,4000.00,0.00
+TB-2611,6220,Electricity,Expense,3000.00,0.00,3000.00,0.00
+TB-2611,6230,Water,Expense,300.00,0.00,300.00,0.00
+TB-2611,6240,Insurance,Expense,1000.00,0.00,1000.00,0.00
+TB-2611,6250,POS software,Expense,200.00,0.00,200.00,0.00
+TB-2611,6260,Bookkeeping fees,Expense,2000.00,0.00,2000.00,0.00
+TB-2611,6300,Payment processing fees,Expense,1939.05,0.00,1939.05,0.00
+TB-2611,TOTAL,,,1860215.06,1860215.06,717892.83,717892.83

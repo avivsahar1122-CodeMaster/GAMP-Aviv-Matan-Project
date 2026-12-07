@@ -1,0 +1,327 @@
+﻿log_id,datetime,actor,action,details,doc_ref
+LOG-2611-00001,2026-11-01 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00002,2026-11-01 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-001
+LOG-2611-00003,2026-11-01 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (4 lot moves),RST-261101-1
+LOG-2611-00004,2026-11-01 08:00:00,George,SHIFT_START,Manager,TS-2611-002
+LOG-2611-00005,2026-11-01 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-01
+LOG-2611-00006,2026-11-01 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-01
+LOG-2611-00007,2026-11-01 10:00:00,George,EXPENSE_INVOICE_RECEIVED,Yeruham Properties Ltd: Rent November 2026,EXP-2611-01
+LOG-2611-00008,2026-11-01 10:00:00,George,EXPENSE_INVOICE_RECEIVED,KupaSoft Ltd (fictional): POS software subscription November,EXP-2611-02
+LOG-2611-00009,2026-11-01 10:00:00,George,EXPENSE_INVOICE_RECEIVED,SafeShop Insurance (fictional): Shop insurance November,EXP-2611-03
+LOG-2611-00010,2026-11-01 10:00:00,George,EXPENSE_INVOICE_RECEIVED,Tel Aviv-Yafo Municipality: Municipal tax (arnona) November,EXP-2611-04
+LOG-2611-00011,2026-11-01 10:30:00,George,PAYMENT_SENT,Bank transfer / direct debit to Yeruham Properties Ltd,EXP-2611-01
+LOG-2611-00012,2026-11-01 15:00:00,George,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261101-2
+LOG-2611-00013,2026-11-01 17:00:00,George,SHIFT_END,Manager,TS-2611-002
+LOG-2611-00014,2026-11-01 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (7 lines),WST-261101
+LOG-2611-00015,2026-11-01 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (214 receipts)",Z-2611-01
+LOG-2611-00016,2026-11-01 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-001
+LOG-2611-00017,2026-11-01 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-01
+LOG-2611-00018,2026-11-02 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00019,2026-11-02 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-003
+LOG-2611-00020,2026-11-02 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-01;PO-2611-01
+LOG-2611-00021,2026-11-02 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-01
+LOG-2611-00022,2026-11-02 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (67 lot moves),RST-261102-1
+LOG-2611-00023,2026-11-02 08:00:00,George,SHIFT_START,Manager,TS-2611-004
+LOG-2611-00024,2026-11-02 10:30:00,George,PAYMENT_SENT,Bank transfer / direct debit to KupaSoft Ltd (fictional),EXP-2611-02
+LOG-2611-00025,2026-11-02 10:30:00,George,PAYMENT_SENT,Bank transfer / direct debit to SafeShop Insurance (fictional),EXP-2611-03
+LOG-2611-00026,2026-11-02 15:00:00,George,RESTOCK,Shelves refilled from warehouse (43 lot moves),RST-261102-2
+LOG-2611-00027,2026-11-02 17:00:00,George,SHIFT_END,Manager,TS-2611-004
+LOG-2611-00028,2026-11-02 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (1 lines),WST-261102
+LOG-2611-00029,2026-11-02 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (186 receipts)",Z-2611-02
+LOG-2611-00030,2026-11-02 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-003
+LOG-2611-00031,2026-11-02 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-02
+LOG-2611-00032,2026-11-03 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00033,2026-11-03 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-005
+LOG-2611-00034,2026-11-03 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261103-1
+LOG-2611-00035,2026-11-03 08:00:00,George,SHIFT_START,Manager,TS-2611-006
+LOG-2611-00036,2026-11-03 15:00:00,George,RESTOCK,Shelves refilled from warehouse (38 lot moves),RST-261103-2
+LOG-2611-00037,2026-11-03 17:00:00,George,SHIFT_END,Manager,TS-2611-006
+LOG-2611-00038,2026-11-03 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00039,2026-11-03 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (216 receipts)",Z-2611-03
+LOG-2611-00040,2026-11-03 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-005
+LOG-2611-00041,2026-11-03 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-03
+LOG-2611-00042,2026-11-04 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00043,2026-11-04 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-007
+LOG-2611-00044,2026-11-04 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (36 lot moves),RST-261104-1
+LOG-2611-00045,2026-11-04 08:00:00,George,SHIFT_START,Manager,TS-2611-008
+LOG-2611-00046,2026-11-04 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-02
+LOG-2611-00047,2026-11-04 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-02
+LOG-2611-00048,2026-11-04 15:00:00,George,RESTOCK,Shelves refilled from warehouse (24 lot moves),RST-261104-2
+LOG-2611-00049,2026-11-04 17:00:00,George,SHIFT_END,Manager,TS-2611-008
+LOG-2611-00050,2026-11-04 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00051,2026-11-04 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (197 receipts)",Z-2611-04
+LOG-2611-00052,2026-11-04 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-007
+LOG-2611-00053,2026-11-04 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-04
+LOG-2611-00054,2026-11-05 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00055,2026-11-05 07:00:00,Matan,SHIFT_START,"Cashier until 15:00, then stock",TS-2611-009
+LOG-2611-00056,2026-11-05 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-02;PO-2611-02
+LOG-2611-00057,2026-11-05 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-02
+LOG-2611-00058,2026-11-05 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (52 lot moves),RST-261105-1
+LOG-2611-00059,2026-11-05 08:00:00,George,SHIFT_START,Manager,TS-2611-010
+LOG-2611-00060,2026-11-05 15:00:00,Aviv,SHIFT_START,Cashier,TS-2611-011
+LOG-2611-00061,2026-11-05 15:00:00,Matan,RESTOCK,Shelves refilled from warehouse (41 lot moves),RST-261105-2
+LOG-2611-00062,2026-11-05 17:00:00,George,SHIFT_END,Manager,TS-2611-010
+LOG-2611-00063,2026-11-05 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00064,2026-11-05 22:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (240 receipts)",Z-2611-05
+LOG-2611-00065,2026-11-05 23:00:00,Matan,SHIFT_END,"Cashier until 15:00, then stock",TS-2611-009
+LOG-2611-00066,2026-11-05 23:00:00,Aviv,SHIFT_END,Cashier,TS-2611-011
+LOG-2611-00067,2026-11-05 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-05
+LOG-2611-00068,2026-11-06 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00069,2026-11-06 07:00:00,Matan,SHIFT_START,Stock / receiving,TS-2611-012
+LOG-2611-00070,2026-11-06 07:00:00,Aviv,SHIFT_START,Cashier,TS-2611-013
+LOG-2611-00071,2026-11-06 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261106-1
+LOG-2611-00072,2026-11-06 11:00:00,Matan,RESTOCK,Shelves refilled from warehouse (38 lot moves),RST-261106-2
+LOG-2611-00073,2026-11-06 14:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00074,2026-11-06 14:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (285 receipts)",Z-2611-06
+LOG-2611-00075,2026-11-06 15:00:00,Matan,SHIFT_END,Stock / receiving,TS-2611-012
+LOG-2611-00076,2026-11-06 15:00:00,Aviv,SHIFT_END,Cashier,TS-2611-013
+LOG-2611-00077,2026-11-06 15:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-06
+LOG-2611-00078,2026-11-08 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00079,2026-11-08 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-014
+LOG-2611-00080,2026-11-08 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (31 lot moves),RST-261108-1
+LOG-2611-00081,2026-11-08 08:00:00,George,SHIFT_START,Manager,TS-2611-015
+LOG-2611-00082,2026-11-08 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-03
+LOG-2611-00083,2026-11-08 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-03
+LOG-2611-00084,2026-11-08 15:00:00,George,RESTOCK,Shelves refilled from warehouse (20 lot moves),RST-261108-2
+LOG-2611-00085,2026-11-08 17:00:00,George,SHIFT_END,Manager,TS-2611-015
+LOG-2611-00086,2026-11-08 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (2 lines),WST-261108
+LOG-2611-00087,2026-11-08 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (202 receipts)",Z-2611-07
+LOG-2611-00088,2026-11-08 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-014
+LOG-2611-00089,2026-11-08 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-07
+LOG-2611-00090,2026-11-09 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00091,2026-11-09 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-016
+LOG-2611-00092,2026-11-09 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-03;PO-2611-03
+LOG-2611-00093,2026-11-09 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-03
+LOG-2611-00094,2026-11-09 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (50 lot moves),RST-261109-1
+LOG-2611-00095,2026-11-09 08:00:00,George,SHIFT_START,Manager,TS-2611-017
+LOG-2611-00096,2026-11-09 10:00:00,George,PAYMENT_SENT,October salaries transferred (prepared by Nili),OB-08
+LOG-2611-00097,2026-11-09 15:00:00,George,RESTOCK,Shelves refilled from warehouse (41 lot moves),RST-261109-2
+LOG-2611-00098,2026-11-09 17:00:00,George,SHIFT_END,Manager,TS-2611-017
+LOG-2611-00099,2026-11-09 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (1 lines),WST-261109
+LOG-2611-00100,2026-11-09 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (193 receipts)",Z-2611-08
+LOG-2611-00101,2026-11-09 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-016
+LOG-2611-00102,2026-11-09 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-08
+LOG-2611-00103,2026-11-10 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00104,2026-11-10 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-018
+LOG-2611-00105,2026-11-10 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (41 lot moves),RST-261110-1
+LOG-2611-00106,2026-11-10 08:00:00,George,SHIFT_START,Manager,TS-2611-019
+LOG-2611-00107,2026-11-10 10:30:00,George,PAYMENT_SENT,Bank transfer / direct debit to Tel Aviv-Yafo Municipality,EXP-2611-04
+LOG-2611-00108,2026-11-10 15:00:00,George,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261110-2
+LOG-2611-00109,2026-11-10 17:00:00,George,SHIFT_END,Manager,TS-2611-019
+LOG-2611-00110,2026-11-10 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00111,2026-11-10 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (197 receipts)",Z-2611-09
+LOG-2611-00112,2026-11-10 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-018
+LOG-2611-00113,2026-11-10 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-09
+LOG-2611-00114,2026-11-11 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00115,2026-11-11 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-020
+LOG-2611-00116,2026-11-11 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261111-1
+LOG-2611-00117,2026-11-11 08:00:00,George,SHIFT_START,Manager,TS-2611-021
+LOG-2611-00118,2026-11-11 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-04
+LOG-2611-00119,2026-11-11 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-04
+LOG-2611-00120,2026-11-11 15:00:00,George,RESTOCK,Shelves refilled from warehouse (34 lot moves),RST-261111-2
+LOG-2611-00121,2026-11-11 17:00:00,George,SHIFT_END,Manager,TS-2611-021
+LOG-2611-00122,2026-11-11 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00123,2026-11-11 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (203 receipts)",Z-2611-10
+LOG-2611-00124,2026-11-11 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-020
+LOG-2611-00125,2026-11-11 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-10
+LOG-2611-00126,2026-11-12 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00127,2026-11-12 07:00:00,Matan,SHIFT_START,"Cashier until 15:00, then stock",TS-2611-022
+LOG-2611-00128,2026-11-12 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-04;PO-2611-04
+LOG-2611-00129,2026-11-12 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-04
+LOG-2611-00130,2026-11-12 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (55 lot moves),RST-261112-1
+LOG-2611-00131,2026-11-12 08:00:00,George,SHIFT_START,Manager,TS-2611-023
+LOG-2611-00132,2026-11-12 10:00:00,George,EXPENSE_INVOICE_RECEIVED,City Water Co. (fictional): Water Oct 15 - Nov 11,EXP-2611-05
+LOG-2611-00133,2026-11-12 15:00:00,Aviv,SHIFT_START,Cashier,TS-2611-024
+LOG-2611-00134,2026-11-12 15:00:00,Matan,RESTOCK,Shelves refilled from warehouse (46 lot moves),RST-261112-2
+LOG-2611-00135,2026-11-12 17:00:00,George,SHIFT_END,Manager,TS-2611-023
+LOG-2611-00136,2026-11-12 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (3 lines),WST-261112
+LOG-2611-00137,2026-11-12 22:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (258 receipts)",Z-2611-11
+LOG-2611-00138,2026-11-12 23:00:00,Matan,SHIFT_END,"Cashier until 15:00, then stock",TS-2611-022
+LOG-2611-00139,2026-11-12 23:00:00,Aviv,SHIFT_END,Cashier,TS-2611-024
+LOG-2611-00140,2026-11-12 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-11
+LOG-2611-00141,2026-11-13 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00142,2026-11-13 07:00:00,Matan,SHIFT_START,Stock / receiving,TS-2611-025
+LOG-2611-00143,2026-11-13 07:00:00,Aviv,SHIFT_START,Cashier,TS-2611-026
+LOG-2611-00144,2026-11-13 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (42 lot moves),RST-261113-1
+LOG-2611-00145,2026-11-13 11:00:00,Matan,RESTOCK,Shelves refilled from warehouse (38 lot moves),RST-261113-2
+LOG-2611-00146,2026-11-13 14:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00147,2026-11-13 14:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (282 receipts)",Z-2611-12
+LOG-2611-00148,2026-11-13 15:00:00,Matan,SHIFT_END,Stock / receiving,TS-2611-025
+LOG-2611-00149,2026-11-13 15:00:00,Aviv,SHIFT_END,Cashier,TS-2611-026
+LOG-2611-00150,2026-11-13 15:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-12
+LOG-2611-00151,2026-11-15 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00152,2026-11-15 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-027
+LOG-2611-00153,2026-11-15 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (31 lot moves),RST-261115-1
+LOG-2611-00154,2026-11-15 08:00:00,George,SHIFT_START,Manager,TS-2611-028
+LOG-2611-00155,2026-11-15 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-05
+LOG-2611-00156,2026-11-15 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-05
+LOG-2611-00157,2026-11-15 10:00:00,George,PAYMENT_SENT,October VAT paid (report prepared by Nili),OB-09
+LOG-2611-00158,2026-11-15 15:00:00,George,RESTOCK,Shelves refilled from warehouse (17 lot moves),RST-261115-2
+LOG-2611-00159,2026-11-15 17:00:00,George,SHIFT_END,Manager,TS-2611-028
+LOG-2611-00160,2026-11-15 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (2 lines),WST-261115
+LOG-2611-00161,2026-11-15 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (186 receipts)",Z-2611-13
+LOG-2611-00162,2026-11-15 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-027
+LOG-2611-00163,2026-11-15 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-13
+LOG-2611-00164,2026-11-16 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00165,2026-11-16 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-029
+LOG-2611-00166,2026-11-16 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-05;PO-2611-05
+LOG-2611-00167,2026-11-16 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-05
+LOG-2611-00168,2026-11-16 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (43 lot moves),RST-261116-1
+LOG-2611-00169,2026-11-16 08:00:00,George,SHIFT_START,Manager,TS-2611-030
+LOG-2611-00170,2026-11-16 15:00:00,George,RESTOCK,Shelves refilled from warehouse (42 lot moves),RST-261116-2
+LOG-2611-00171,2026-11-16 17:00:00,George,SHIFT_END,Manager,TS-2611-030
+LOG-2611-00172,2026-11-16 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (1 lines),WST-261116
+LOG-2611-00173,2026-11-16 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (195 receipts)",Z-2611-14
+LOG-2611-00174,2026-11-16 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-029
+LOG-2611-00175,2026-11-16 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-14
+LOG-2611-00176,2026-11-17 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00177,2026-11-17 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-031
+LOG-2611-00178,2026-11-17 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261117-1
+LOG-2611-00179,2026-11-17 08:00:00,George,SHIFT_START,Manager,TS-2611-032
+LOG-2611-00180,2026-11-17 15:00:00,George,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261117-2
+LOG-2611-00181,2026-11-17 17:00:00,George,SHIFT_END,Manager,TS-2611-032
+LOG-2611-00182,2026-11-17 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00183,2026-11-17 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (205 receipts)",Z-2611-15
+LOG-2611-00184,2026-11-17 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-031
+LOG-2611-00185,2026-11-17 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-15
+LOG-2611-00186,2026-11-18 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00187,2026-11-18 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-033
+LOG-2611-00188,2026-11-18 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261118-1
+LOG-2611-00189,2026-11-18 08:00:00,George,SHIFT_START,Manager,TS-2611-034
+LOG-2611-00190,2026-11-18 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-06
+LOG-2611-00191,2026-11-18 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-06
+LOG-2611-00192,2026-11-18 10:00:00,George,EXPENSE_INVOICE_RECEIVED,City Power Co. (fictional): Electricity Oct 15 - Nov 14,EXP-2611-06
+LOG-2611-00193,2026-11-18 15:00:00,George,RESTOCK,Shelves refilled from warehouse (33 lot moves),RST-261118-2
+LOG-2611-00194,2026-11-18 17:00:00,George,SHIFT_END,Manager,TS-2611-034
+LOG-2611-00195,2026-11-18 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00196,2026-11-18 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (198 receipts)",Z-2611-16
+LOG-2611-00197,2026-11-18 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-033
+LOG-2611-00198,2026-11-18 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-16
+LOG-2611-00199,2026-11-19 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00200,2026-11-19 07:00:00,Matan,SHIFT_START,"Cashier until 15:00, then stock",TS-2611-035
+LOG-2611-00201,2026-11-19 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-06;PO-2611-06
+LOG-2611-00202,2026-11-19 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-06
+LOG-2611-00203,2026-11-19 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (52 lot moves),RST-261119-1
+LOG-2611-00204,2026-11-19 08:00:00,George,SHIFT_START,Manager,TS-2611-036
+LOG-2611-00205,2026-11-19 10:30:00,George,PAYMENT_SENT,Bank transfer / direct debit to City Water Co. (fictional),EXP-2611-05
+LOG-2611-00206,2026-11-19 15:00:00,Aviv,SHIFT_START,Cashier,TS-2611-037
+LOG-2611-00207,2026-11-19 15:00:00,Matan,RESTOCK,Shelves refilled from warehouse (47 lot moves),RST-261119-2
+LOG-2611-00208,2026-11-19 17:00:00,George,SHIFT_END,Manager,TS-2611-036
+LOG-2611-00209,2026-11-19 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00210,2026-11-19 22:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (260 receipts)",Z-2611-17
+LOG-2611-00211,2026-11-19 23:00:00,Matan,SHIFT_END,"Cashier until 15:00, then stock",TS-2611-035
+LOG-2611-00212,2026-11-19 23:00:00,Aviv,SHIFT_END,Cashier,TS-2611-037
+LOG-2611-00213,2026-11-19 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-17
+LOG-2611-00214,2026-11-20 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00215,2026-11-20 07:00:00,Matan,SHIFT_START,Stock / receiving,TS-2611-038
+LOG-2611-00216,2026-11-20 07:00:00,Aviv,SHIFT_START,Cashier,TS-2611-039
+LOG-2611-00217,2026-11-20 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261120-1
+LOG-2611-00218,2026-11-20 11:00:00,Matan,RESTOCK,Shelves refilled from warehouse (41 lot moves),RST-261120-2
+LOG-2611-00219,2026-11-20 14:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00220,2026-11-20 14:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (272 receipts)",Z-2611-18
+LOG-2611-00221,2026-11-20 15:00:00,Matan,SHIFT_END,Stock / receiving,TS-2611-038
+LOG-2611-00222,2026-11-20 15:00:00,Aviv,SHIFT_END,Cashier,TS-2611-039
+LOG-2611-00223,2026-11-20 15:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-18
+LOG-2611-00224,2026-11-22 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00225,2026-11-22 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-040
+LOG-2611-00226,2026-11-22 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (31 lot moves),RST-261122-1
+LOG-2611-00227,2026-11-22 08:00:00,George,SHIFT_START,Manager,TS-2611-041
+LOG-2611-00228,2026-11-22 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-07
+LOG-2611-00229,2026-11-22 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-07
+LOG-2611-00230,2026-11-22 15:00:00,George,RESTOCK,Shelves refilled from warehouse (21 lot moves),RST-261122-2
+LOG-2611-00231,2026-11-22 17:00:00,George,SHIFT_END,Manager,TS-2611-041
+LOG-2611-00232,2026-11-22 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (1 lines),WST-261122
+LOG-2611-00233,2026-11-22 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (183 receipts)",Z-2611-19
+LOG-2611-00234,2026-11-22 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-040
+LOG-2611-00235,2026-11-22 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-19
+LOG-2611-00236,2026-11-23 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00237,2026-11-23 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-042
+LOG-2611-00238,2026-11-23 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-07;PO-2611-07
+LOG-2611-00239,2026-11-23 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-07
+LOG-2611-00240,2026-11-23 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (47 lot moves),RST-261123-1
+LOG-2611-00241,2026-11-23 08:00:00,George,SHIFT_START,Manager,TS-2611-043
+LOG-2611-00242,2026-11-23 15:00:00,George,RESTOCK,Shelves refilled from warehouse (43 lot moves),RST-261123-2
+LOG-2611-00243,2026-11-23 17:00:00,George,SHIFT_END,Manager,TS-2611-043
+LOG-2611-00244,2026-11-23 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00245,2026-11-23 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (213 receipts)",Z-2611-20
+LOG-2611-00246,2026-11-23 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-042
+LOG-2611-00247,2026-11-23 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-20
+LOG-2611-00248,2026-11-24 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00249,2026-11-24 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-044
+LOG-2611-00250,2026-11-24 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261124-1
+LOG-2611-00251,2026-11-24 08:00:00,George,SHIFT_START,Manager,TS-2611-045
+LOG-2611-00252,2026-11-24 15:00:00,George,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261124-2
+LOG-2611-00253,2026-11-24 17:00:00,George,SHIFT_END,Manager,TS-2611-045
+LOG-2611-00254,2026-11-24 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00255,2026-11-24 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (183 receipts)",Z-2611-21
+LOG-2611-00256,2026-11-24 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-044
+LOG-2611-00257,2026-11-24 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-21
+LOG-2611-00258,2026-11-25 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00259,2026-11-25 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-046
+LOG-2611-00260,2026-11-25 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (39 lot moves),RST-261125-1
+LOG-2611-00261,2026-11-25 08:00:00,George,SHIFT_START,Manager,TS-2611-047
+LOG-2611-00262,2026-11-25 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-08
+LOG-2611-00263,2026-11-25 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-08
+LOG-2611-00264,2026-11-25 10:30:00,George,PAYMENT_SENT,Bank transfer / direct debit to City Power Co. (fictional),EXP-2611-06
+LOG-2611-00265,2026-11-25 15:00:00,George,RESTOCK,Shelves refilled from warehouse (34 lot moves),RST-261125-2
+LOG-2611-00266,2026-11-25 17:00:00,George,SHIFT_END,Manager,TS-2611-047
+LOG-2611-00267,2026-11-25 22:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00268,2026-11-25 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (197 receipts)",Z-2611-22
+LOG-2611-00269,2026-11-25 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-046
+LOG-2611-00270,2026-11-25 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-22
+LOG-2611-00271,2026-11-26 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00272,2026-11-26 07:00:00,Matan,SHIFT_START,"Cashier until 15:00, then stock",TS-2611-048
+LOG-2611-00273,2026-11-26 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-08;PO-2611-08
+LOG-2611-00274,2026-11-26 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-08
+LOG-2611-00275,2026-11-26 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (54 lot moves),RST-261126-1
+LOG-2611-00276,2026-11-26 08:00:00,George,SHIFT_START,Manager,TS-2611-049
+LOG-2611-00277,2026-11-26 15:00:00,Aviv,SHIFT_START,Cashier,TS-2611-050
+LOG-2611-00278,2026-11-26 15:00:00,Matan,RESTOCK,Shelves refilled from warehouse (48 lot moves),RST-261126-2
+LOG-2611-00279,2026-11-26 17:00:00,George,SHIFT_END,Manager,TS-2611-049
+LOG-2611-00280,2026-11-26 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (2 lines),WST-261126
+LOG-2611-00281,2026-11-26 22:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (260 receipts)",Z-2611-23
+LOG-2611-00282,2026-11-26 23:00:00,Matan,SHIFT_END,"Cashier until 15:00, then stock",TS-2611-048
+LOG-2611-00283,2026-11-26 23:00:00,Aviv,SHIFT_END,Cashier,TS-2611-050
+LOG-2611-00284,2026-11-26 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-23
+LOG-2611-00285,2026-11-27 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00286,2026-11-27 07:00:00,Matan,SHIFT_START,Stock / receiving,TS-2611-051
+LOG-2611-00287,2026-11-27 07:00:00,Aviv,SHIFT_START,Cashier,TS-2611-052
+LOG-2611-00288,2026-11-27 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261127-1
+LOG-2611-00289,2026-11-27 11:00:00,Matan,RESTOCK,Shelves refilled from warehouse (40 lot moves),RST-261127-2
+LOG-2611-00290,2026-11-27 14:50:00,Matan,WASTE_CHECK,Expiry check: nothing expired,
+LOG-2611-00291,2026-11-27 14:55:00,Aviv,Z_REPORT,"Register closed, Z report printed (261 receipts)",Z-2611-24
+LOG-2611-00292,2026-11-27 15:00:00,Matan,SHIFT_END,Stock / receiving,TS-2611-051
+LOG-2611-00293,2026-11-27 15:00:00,Aviv,SHIFT_END,Cashier,TS-2611-052
+LOG-2611-00294,2026-11-27 15:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-24
+LOG-2611-00295,2026-11-29 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00296,2026-11-29 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-053
+LOG-2611-00297,2026-11-29 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (31 lot moves),RST-261129-1
+LOG-2611-00298,2026-11-29 08:00:00,George,SHIFT_START,Manager,TS-2611-054
+LOG-2611-00299,2026-11-29 08:30:00,George,PURCHASE_ORDER_SENT,Order to Sapaki by par-level rule (40 lines),PO-2611-09
+LOG-2611-00300,2026-11-29 09:00:00,George,CASH_DEPOSIT,Cash above 500 ILS float deposited at the bank,DEP-2611-09
+LOG-2611-00301,2026-11-29 15:00:00,George,RESTOCK,Shelves refilled from warehouse (16 lot moves),RST-261129-2
+LOG-2611-00302,2026-11-29 17:00:00,George,SHIFT_END,Manager,TS-2611-054
+LOG-2611-00303,2026-11-29 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (2 lines),WST-261129
+LOG-2611-00304,2026-11-29 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (183 receipts)",Z-2611-25
+LOG-2611-00305,2026-11-29 23:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-053
+LOG-2611-00306,2026-11-29 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-25
+LOG-2611-00307,2026-11-30 07:00:00,Matan,STORE_OPEN,"Store opened, register float 500.00 ILS checked",
+LOG-2611-00308,2026-11-30 07:00:00,Matan,SHIFT_START,Cashier + stock,TS-2611-055
+LOG-2611-00309,2026-11-30 07:00:00,Matan,DELIVERY_RECEIVED,Sapaki delivery received into WAREHOUSE (40 lines),DN-SPK-2611-09;PO-2611-09
+LOG-2611-00310,2026-11-30 07:05:00,Matan,SUPPLIER_INVOICE_RECEIVED,"Invoice handed over with the delivery, filed for Nili",INV-SPK-2611-09
+LOG-2611-00311,2026-11-30 07:10:00,Matan,RESTOCK,Shelves refilled from warehouse (44 lot moves),RST-261130-1
+LOG-2611-00312,2026-11-30 08:00:00,George,SHIFT_START,Manager,TS-2611-056
+LOG-2611-00313,2026-11-30 10:00:00,George,PAYMENT_SENT,Sapaki October balance paid by bank transfer,OB-07
+LOG-2611-00314,2026-11-30 12:00:00,George,EXPENSE_INVOICE_RECEIVED,PayLine monthly fee statement (direct debit),EXP-2611-08
+LOG-2611-00315,2026-11-30 15:00:00,George,RESTOCK,Shelves refilled from warehouse (42 lot moves),RST-261130-2
+LOG-2611-00316,2026-11-30 18:00:00,George,EXPENSE_INVOICE_RECEIVED,Nili - Bookkeeping Services: Bookkeeping services November,EXP-2611-07
+LOG-2611-00317,2026-11-30 22:50:00,Matan,WASTE_CHECK,Expired lots removed and logged (2 lines),WST-261130
+LOG-2611-00318,2026-11-30 22:55:00,Matan,Z_REPORT,"Register closed, Z report printed (200 receipts)",Z-2611-26
+LOG-2611-00319,2026-11-30 23:00:00,Matan,STORE_CLOSE,Store closed and locked,Z-2611-26
+LOG-2611-00320,2026-11-30 23:00:00,George,STOCK_COUNT_START,Month-end physical count with Matan (shelf + warehouse),
+LOG-2611-00321,2026-11-30 23:45:00,George,STOCK_COUNT_DONE,Count sheet signed; differences posted as stock adjustments,CNT-2611
+LOG-2611-00322,2026-12-01 00:00:00,Matan,SHIFT_END,Cashier + stock,TS-2611-055
+LOG-2611-00323,2026-12-01 00:00:00,George,SHIFT_END,Manager,TS-2611-056
+LOG-2611-00324,2026-12-01 10:00:00,Nili,PAYROLL_PREPARED,"November payroll from timesheets (gross only), pay date Dec 9",PAY-2611
+LOG-2611-00325,2026-12-03 11:00:00,Nili,VAT_REPORT_PREPARED,"November VAT report prepared, due 2026-12-15",VAT-2611
+LOG-2611-00326,2026-12-03 12:00:00,Nili,MONTH_CLOSE,"Journal posted (JE-2611-0092 last entry), trial balance and monthly summary issued",TB-2611;SUM-2611

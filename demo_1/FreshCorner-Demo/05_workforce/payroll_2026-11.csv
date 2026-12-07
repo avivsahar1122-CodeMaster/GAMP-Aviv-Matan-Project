@@ -1,0 +1,4 @@
+﻿payroll_id,period,employee_id,employee,pay_type,hours,hourly_rate_ils,gross_pay_ils,pay_date,note
+PAY-2611,2026-11,E01,George,Monthly salary,205.00,,14000.00,2026-12-09,"Gross only; no overtime premium, social contributions or tax modeled"
+PAY-2611,2026-11,E02,Matan,Hourly,385.00,40.00,15400.00,2026-12-09,"Gross only; no overtime premium, social contributions or tax modeled"
+PAY-2611,2026-11,E03,Aviv,Hourly,64.00,50.00,3200.00,2026-12-09,"Gross only; no overtime premium, social contributions or tax modeled"

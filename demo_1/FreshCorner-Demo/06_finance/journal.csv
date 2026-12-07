@@ -1,0 +1,261 @@
+﻿je_id,date,line_no,account,account_name,debit_ils,credit_ils,description,source_doc
+JE-2611-0001,2026-11-01,1,1020,Bank current account,80000.00,0.00,Opening balances November 2026,OB-01
+JE-2611-0001,2026-11-01,2,1010,Cash on hand (register + safe),500.00,0.00,Opening balances November 2026,OB-02
+JE-2611-0001,2026-11-01,3,1010,Cash on hand (register + safe),16500.00,0.00,Opening balances November 2026,OB-03
+JE-2611-0001,2026-11-01,4,1110,Card and Bit clearing,13500.00,0.00,Opening balances November 2026,OB-04
+JE-2611-0001,2026-11-01,5,1110,Card and Bit clearing,14000.00,0.00,Opening balances November 2026,OB-05
+JE-2611-0001,2026-11-01,6,1300,Inventory,17170.00,0.00,Opening balances November 2026,OB-06
+JE-2611-0001,2026-11-01,7,2100,Supplier payable - Sapaki,0.00,275000.00,Opening balances November 2026,OB-07
+JE-2611-0001,2026-11-01,8,2300,Salaries payable,0.00,33040.00,Opening balances November 2026,OB-08
+JE-2611-0001,2026-11-01,9,2210,VAT payable to tax authority (settlement),0.00,14000.00,Opening balances November 2026,OB-09
+JE-2611-0001,2026-11-01,10,3000,Owner's equity,180370.00,0.00,Opening balances November 2026,OB-10
+JE-2611-0002,2026-11-01,1,1020,Bank current account,13500.00,0.00,Card & Bit settlement (October),OB-04
+JE-2611-0002,2026-11-01,2,1110,Card and Bit clearing,0.00,13500.00,Card & Bit settlement (October),OB-04
+JE-2611-0003,2026-11-01,1,1020,Bank current account,14000.00,0.00,Card & Bit settlement (October),OB-05
+JE-2611-0003,2026-11-01,2,1110,Card and Bit clearing,0.00,14000.00,Card & Bit settlement (October),OB-05
+JE-2611-0004,2026-11-01,1,1020,Bank current account,16500.00,0.00,Cash deposit to bank DEP-2611-01,DEP-2611-01
+JE-2611-0004,2026-11-01,2,1010,Cash on hand (register + safe),0.00,16500.00,Cash deposit to bank DEP-2611-01,DEP-2611-01
+JE-2611-0005,2026-11-01,1,6200,Rent,20000.00,0.00,Invoice Yeruham Properties Ltd YP-2026-11,EXP-2611-01
+JE-2611-0005,2026-11-01,2,1400,VAT input,3600.00,0.00,Invoice Yeruham Properties Ltd YP-2026-11,EXP-2611-01
+JE-2611-0005,2026-11-01,3,2110,Other vendors payable,0.00,23600.00,Invoice Yeruham Properties Ltd YP-2026-11,EXP-2611-01
+JE-2611-0006,2026-11-01,1,6250,POS software,200.00,0.00,Invoice KupaSoft Ltd (fictional) KS-88011,EXP-2611-02
+JE-2611-0006,2026-11-01,2,1400,VAT input,36.00,0.00,Invoice KupaSoft Ltd (fictional) KS-88011,EXP-2611-02
+JE-2611-0006,2026-11-01,3,2110,Other vendors payable,0.00,236.00,Invoice KupaSoft Ltd (fictional) KS-88011,EXP-2611-02
+JE-2611-0007,2026-11-01,1,6240,Insurance,1000.00,0.00,Invoice SafeShop Insurance (fictional) SS-5511,EXP-2611-03
+JE-2611-0007,2026-11-01,2,1400,VAT input,180.00,0.00,Invoice SafeShop Insurance (fictional) SS-5511,EXP-2611-03
+JE-2611-0007,2026-11-01,3,2110,Other vendors payable,0.00,1180.00,Invoice SafeShop Insurance (fictional) SS-5511,EXP-2611-03
+JE-2611-0008,2026-11-01,1,6210,Municipal tax (arnona),4000.00,0.00,Invoice Tel Aviv-Yafo Municipality ARN-301122,EXP-2611-04
+JE-2611-0008,2026-11-01,2,1400,VAT input,720.00,0.00,Invoice Tel Aviv-Yafo Municipality ARN-301122,EXP-2611-04
+JE-2611-0008,2026-11-01,3,2110,Other vendors payable,0.00,4720.00,Invoice Tel Aviv-Yafo Municipality ARN-301122,EXP-2611-04
+JE-2611-0009,2026-11-01,1,2110,Other vendors payable,23600.00,0.00,Payment Yeruham Properties Ltd YP-2026-11,EXP-2611-01
+JE-2611-0009,2026-11-01,2,1020,Bank current account,0.00,23600.00,Payment Yeruham Properties Ltd YP-2026-11,EXP-2611-01
+JE-2611-0010,2026-11-01,1,1010,Cash on hand (register + safe),5386.37,0.00,Daily sales Z-2611-01,Z-2611-01
+JE-2611-0010,2026-11-01,2,1110,Card and Bit clearing,11110.89,0.00,Daily sales Z-2611-01,Z-2611-01
+JE-2611-0010,2026-11-01,3,4000,Sales,0.00,13980.66,Daily sales Z-2611-01,Z-2611-01
+JE-2611-0010,2026-11-01,4,2200,VAT output,0.00,2516.60,Daily sales Z-2611-01,Z-2611-01
+JE-2611-0011,2026-11-02,1,1020,Bank current account,11110.89,0.00,Card & Bit settlement Z-2611-01,Z-2611-01
+JE-2611-0011,2026-11-02,2,1110,Card and Bit clearing,0.00,11110.89,Card & Bit settlement Z-2611-01,Z-2611-01
+JE-2611-0012,2026-11-02,1,5000,Purchases - goods for resale,21218.00,0.00,Sapaki invoice INV-SPK-2611-01,INV-SPK-2611-01
+JE-2611-0012,2026-11-02,2,1400,VAT input,3819.24,0.00,Sapaki invoice INV-SPK-2611-01,INV-SPK-2611-01
+JE-2611-0012,2026-11-02,3,2100,Supplier payable - Sapaki,0.00,25037.24,Sapaki invoice INV-SPK-2611-01,INV-SPK-2611-01
+JE-2611-0013,2026-11-02,1,2110,Other vendors payable,236.00,0.00,Payment KupaSoft Ltd (fictional) KS-88011,EXP-2611-02
+JE-2611-0013,2026-11-02,2,1020,Bank current account,0.00,236.00,Payment KupaSoft Ltd (fictional) KS-88011,EXP-2611-02
+JE-2611-0014,2026-11-02,1,2110,Other vendors payable,1180.00,0.00,Payment SafeShop Insurance (fictional) SS-5511,EXP-2611-03
+JE-2611-0014,2026-11-02,2,1020,Bank current account,0.00,1180.00,Payment SafeShop Insurance (fictional) SS-5511,EXP-2611-03
+JE-2611-0015,2026-11-02,1,1010,Cash on hand (register + safe),4428.95,0.00,Daily sales Z-2611-02,Z-2611-02
+JE-2611-0015,2026-11-02,2,1110,Card and Bit clearing,9224.50,0.00,Daily sales Z-2611-02,Z-2611-02
+JE-2611-0015,2026-11-02,3,4000,Sales,0.00,11570.72,Daily sales Z-2611-02,Z-2611-02
+JE-2611-0015,2026-11-02,4,2200,VAT output,0.00,2082.73,Daily sales Z-2611-02,Z-2611-02
+JE-2611-0016,2026-11-03,1,1020,Bank current account,9224.50,0.00,Card & Bit settlement Z-2611-02,Z-2611-02
+JE-2611-0016,2026-11-03,2,1110,Card and Bit clearing,0.00,9224.50,Card & Bit settlement Z-2611-02,Z-2611-02
+JE-2611-0017,2026-11-03,1,1010,Cash on hand (register + safe),5694.67,0.00,Daily sales Z-2611-03,Z-2611-03
+JE-2611-0017,2026-11-03,2,1110,Card and Bit clearing,10914.83,0.00,Daily sales Z-2611-03,Z-2611-03
+JE-2611-0017,2026-11-03,3,4000,Sales,0.00,14075.89,Daily sales Z-2611-03,Z-2611-03
+JE-2611-0017,2026-11-03,4,2200,VAT output,0.00,2533.61,Daily sales Z-2611-03,Z-2611-03
+JE-2611-0018,2026-11-04,1,1020,Bank current account,10914.83,0.00,Card & Bit settlement Z-2611-03,Z-2611-03
+JE-2611-0018,2026-11-04,2,1110,Card and Bit clearing,0.00,10914.83,Card & Bit settlement Z-2611-03,Z-2611-03
+JE-2611-0019,2026-11-04,1,1020,Bank current account,15509.99,0.00,Cash deposit to bank DEP-2611-02,DEP-2611-02
+JE-2611-0019,2026-11-04,2,1010,Cash on hand (register + safe),0.00,15509.99,Cash deposit to bank DEP-2611-02,DEP-2611-02
+JE-2611-0020,2026-11-04,1,1010,Cash on hand (register + safe),4580.09,0.00,Daily sales Z-2611-04,Z-2611-04
+JE-2611-0020,2026-11-04,2,1110,Card and Bit clearing,10052.47,0.00,Daily sales Z-2611-04,Z-2611-04
+JE-2611-0020,2026-11-04,3,4000,Sales,0.00,12400.45,Daily sales Z-2611-04,Z-2611-04
+JE-2611-0020,2026-11-04,4,2200,VAT output,0.00,2232.11,Daily sales Z-2611-04,Z-2611-04
+JE-2611-0021,2026-11-05,1,1020,Bank current account,10052.47,0.00,Card & Bit settlement Z-2611-04,Z-2611-04
+JE-2611-0021,2026-11-05,2,1110,Card and Bit clearing,0.00,10052.47,Card & Bit settlement Z-2611-04,Z-2611-04
+JE-2611-0022,2026-11-05,1,5000,Purchases - goods for resale,26253.00,0.00,Sapaki invoice INV-SPK-2611-02,INV-SPK-2611-02
+JE-2611-0022,2026-11-05,2,1400,VAT input,4725.54,0.00,Sapaki invoice INV-SPK-2611-02,INV-SPK-2611-02
+JE-2611-0022,2026-11-05,3,2100,Supplier payable - Sapaki,0.00,30978.54,Sapaki invoice INV-SPK-2611-02,INV-SPK-2611-02
+JE-2611-0023,2026-11-05,1,1010,Cash on hand (register + safe),4439.77,0.00,Daily sales Z-2611-05,Z-2611-05
+JE-2611-0023,2026-11-05,2,1110,Card and Bit clearing,12395.90,0.00,Daily sales Z-2611-05,Z-2611-05
+JE-2611-0023,2026-11-05,3,4000,Sales,0.00,14267.50,Daily sales Z-2611-05,Z-2611-05
+JE-2611-0023,2026-11-05,4,2200,VAT output,0.00,2568.17,Daily sales Z-2611-05,Z-2611-05
+JE-2611-0024,2026-11-06,1,1010,Cash on hand (register + safe),6757.65,0.00,Daily sales Z-2611-06,Z-2611-06
+JE-2611-0024,2026-11-06,2,1110,Card and Bit clearing,13207.06,0.00,Daily sales Z-2611-06,Z-2611-06
+JE-2611-0024,2026-11-06,3,4000,Sales,0.00,16919.21,Daily sales Z-2611-06,Z-2611-06
+JE-2611-0024,2026-11-06,4,2200,VAT output,0.00,3045.50,Daily sales Z-2611-06,Z-2611-06
+JE-2611-0025,2026-11-08,1,1020,Bank current account,12395.90,0.00,Card & Bit settlement Z-2611-05,Z-2611-05
+JE-2611-0025,2026-11-08,2,1110,Card and Bit clearing,0.00,12395.90,Card & Bit settlement Z-2611-05,Z-2611-05
+JE-2611-0026,2026-11-08,1,1020,Bank current account,13207.06,0.00,Card & Bit settlement Z-2611-06,Z-2611-06
+JE-2611-0026,2026-11-08,2,1110,Card and Bit clearing,0.00,13207.06,Card & Bit settlement Z-2611-06,Z-2611-06
+JE-2611-0027,2026-11-08,1,1020,Bank current account,15777.51,0.00,Cash deposit to bank DEP-2611-03,DEP-2611-03
+JE-2611-0027,2026-11-08,2,1010,Cash on hand (register + safe),0.00,15777.51,Cash deposit to bank DEP-2611-03,DEP-2611-03
+JE-2611-0028,2026-11-08,1,1010,Cash on hand (register + safe),3221.31,0.00,Daily sales Z-2611-07,Z-2611-07
+JE-2611-0028,2026-11-08,2,1110,Card and Bit clearing,7561.79,0.00,Daily sales Z-2611-07,Z-2611-07
+JE-2611-0028,2026-11-08,3,4000,Sales,0.00,9138.15,Daily sales Z-2611-07,Z-2611-07
+JE-2611-0028,2026-11-08,4,2200,VAT output,0.00,1644.95,Daily sales Z-2611-07,Z-2611-07
+JE-2611-0029,2026-11-09,1,1020,Bank current account,7561.79,0.00,Card & Bit settlement Z-2611-07,Z-2611-07
+JE-2611-0029,2026-11-09,2,1110,Card and Bit clearing,0.00,7561.79,Card & Bit settlement Z-2611-07,Z-2611-07
+JE-2611-0030,2026-11-09,1,5000,Purchases - goods for resale,29858.00,0.00,Sapaki invoice INV-SPK-2611-03,INV-SPK-2611-03
+JE-2611-0030,2026-11-09,2,1400,VAT input,5374.44,0.00,Sapaki invoice INV-SPK-2611-03,INV-SPK-2611-03
+JE-2611-0030,2026-11-09,3,2100,Supplier payable - Sapaki,0.00,35232.44,Sapaki invoice INV-SPK-2611-03,INV-SPK-2611-03
+JE-2611-0031,2026-11-09,1,2300,Salaries payable,33040.00,0.00,Pay October salaries,OB-08
+JE-2611-0031,2026-11-09,2,1020,Bank current account,0.00,33040.00,Pay October salaries,OB-08
+JE-2611-0032,2026-11-09,1,1010,Cash on hand (register + safe),3625.19,0.00,Daily sales Z-2611-08,Z-2611-08
+JE-2611-0032,2026-11-09,2,1110,Card and Bit clearing,9614.74,0.00,Daily sales Z-2611-08,Z-2611-08
+JE-2611-0032,2026-11-09,3,4000,Sales,0.00,11220.19,Daily sales Z-2611-08,Z-2611-08
+JE-2611-0032,2026-11-09,4,2200,VAT output,0.00,2019.74,Daily sales Z-2611-08,Z-2611-08
+JE-2611-0033,2026-11-10,1,1020,Bank current account,9614.74,0.00,Card & Bit settlement Z-2611-08,Z-2611-08
+JE-2611-0033,2026-11-10,2,1110,Card and Bit clearing,0.00,9614.74,Card & Bit settlement Z-2611-08,Z-2611-08
+JE-2611-0034,2026-11-10,1,2110,Other vendors payable,4720.00,0.00,Payment Tel Aviv-Yafo Municipality ARN-301122,EXP-2611-04
+JE-2611-0034,2026-11-10,2,1020,Bank current account,0.00,4720.00,Payment Tel Aviv-Yafo Municipality ARN-301122,EXP-2611-04
+JE-2611-0035,2026-11-10,1,1010,Cash on hand (register + safe),4056.82,0.00,Daily sales Z-2611-09,Z-2611-09
+JE-2611-0035,2026-11-10,2,1110,Card and Bit clearing,10629.35,0.00,Daily sales Z-2611-09,Z-2611-09
+JE-2611-0035,2026-11-10,3,4000,Sales,0.00,12445.95,Daily sales Z-2611-09,Z-2611-09
+JE-2611-0035,2026-11-10,4,2200,VAT output,0.00,2240.22,Daily sales Z-2611-09,Z-2611-09
+JE-2611-0036,2026-11-11,1,1020,Bank current account,10629.35,0.00,Card & Bit settlement Z-2611-09,Z-2611-09
+JE-2611-0036,2026-11-11,2,1110,Card and Bit clearing,0.00,10629.35,Card & Bit settlement Z-2611-09,Z-2611-09
+JE-2611-0037,2026-11-11,1,1020,Bank current account,10903.32,0.00,Cash deposit to bank DEP-2611-04,DEP-2611-04
+JE-2611-0037,2026-11-11,2,1010,Cash on hand (register + safe),0.00,10903.32,Cash deposit to bank DEP-2611-04,DEP-2611-04
+JE-2611-0038,2026-11-11,1,1010,Cash on hand (register + safe),3392.56,0.00,Daily sales Z-2611-10,Z-2611-10
+JE-2611-0038,2026-11-11,2,1110,Card and Bit clearing,11500.94,0.00,Daily sales Z-2611-10,Z-2611-10
+JE-2611-0038,2026-11-11,3,4000,Sales,0.00,12621.62,Daily sales Z-2611-10,Z-2611-10
+JE-2611-0038,2026-11-11,4,2200,VAT output,0.00,2271.88,Daily sales Z-2611-10,Z-2611-10
+JE-2611-0039,2026-11-12,1,1020,Bank current account,11500.94,0.00,Card & Bit settlement Z-2611-10,Z-2611-10
+JE-2611-0039,2026-11-12,2,1110,Card and Bit clearing,0.00,11500.94,Card & Bit settlement Z-2611-10,Z-2611-10
+JE-2611-0040,2026-11-12,1,5000,Purchases - goods for resale,22839.00,0.00,Sapaki invoice INV-SPK-2611-04,INV-SPK-2611-04
+JE-2611-0040,2026-11-12,2,1400,VAT input,4111.02,0.00,Sapaki invoice INV-SPK-2611-04,INV-SPK-2611-04
+JE-2611-0040,2026-11-12,3,2100,Supplier payable - Sapaki,0.00,26950.02,Sapaki invoice INV-SPK-2611-04,INV-SPK-2611-04
+JE-2611-0041,2026-11-12,1,6230,Water,300.00,0.00,Invoice City Water Co. (fictional) CW-77120,EXP-2611-05
+JE-2611-0041,2026-11-12,2,1400,VAT input,54.00,0.00,Invoice City Water Co. (fictional) CW-77120,EXP-2611-05
+JE-2611-0041,2026-11-12,3,2110,Other vendors payable,0.00,354.00,Invoice City Water Co. (fictional) CW-77120,EXP-2611-05
+JE-2611-0042,2026-11-12,1,1010,Cash on hand (register + safe),5436.07,0.00,Daily sales Z-2611-11,Z-2611-11
+JE-2611-0042,2026-11-12,2,1110,Card and Bit clearing,13835.64,0.00,Daily sales Z-2611-11,Z-2611-11
+JE-2611-0042,2026-11-12,3,4000,Sales,0.00,16331.90,Daily sales Z-2611-11,Z-2611-11
+JE-2611-0042,2026-11-12,4,2200,VAT output,0.00,2939.81,Daily sales Z-2611-11,Z-2611-11
+JE-2611-0043,2026-11-13,1,1010,Cash on hand (register + safe),7223.07,0.00,Daily sales Z-2611-12,Z-2611-12
+JE-2611-0043,2026-11-13,2,1110,Card and Bit clearing,13255.66,0.00,Daily sales Z-2611-12,Z-2611-12
+JE-2611-0043,2026-11-13,3,4000,Sales,0.00,17354.82,Daily sales Z-2611-12,Z-2611-12
+JE-2611-0043,2026-11-13,4,2200,VAT output,0.00,3123.91,Daily sales Z-2611-12,Z-2611-12
+JE-2611-0044,2026-11-15,1,1020,Bank current account,13835.64,0.00,Card & Bit settlement Z-2611-11,Z-2611-11
+JE-2611-0044,2026-11-15,2,1110,Card and Bit clearing,0.00,13835.64,Card & Bit settlement Z-2611-11,Z-2611-11
+JE-2611-0045,2026-11-15,1,1020,Bank current account,13255.66,0.00,Card & Bit settlement Z-2611-12,Z-2611-12
+JE-2611-0045,2026-11-15,2,1110,Card and Bit clearing,0.00,13255.66,Card & Bit settlement Z-2611-12,Z-2611-12
+JE-2611-0046,2026-11-15,1,1020,Bank current account,16051.70,0.00,Cash deposit to bank DEP-2611-05,DEP-2611-05
+JE-2611-0046,2026-11-15,2,1010,Cash on hand (register + safe),0.00,16051.70,Cash deposit to bank DEP-2611-05,DEP-2611-05
+JE-2611-0047,2026-11-15,1,2210,VAT payable to tax authority (settlement),14000.00,0.00,Pay October VAT,OB-09
+JE-2611-0047,2026-11-15,2,1020,Bank current account,0.00,14000.00,Pay October VAT,OB-09
+JE-2611-0048,2026-11-15,1,1010,Cash on hand (register + safe),2831.72,0.00,Daily sales Z-2611-13,Z-2611-13
+JE-2611-0048,2026-11-15,2,1110,Card and Bit clearing,6823.64,0.00,Daily sales Z-2611-13,Z-2611-13
+JE-2611-0048,2026-11-15,3,4000,Sales,0.00,8182.48,Daily sales Z-2611-13,Z-2611-13
+JE-2611-0048,2026-11-15,4,2200,VAT output,0.00,1472.88,Daily sales Z-2611-13,Z-2611-13
+JE-2611-0049,2026-11-16,1,1020,Bank current account,6823.64,0.00,Card & Bit settlement Z-2611-13,Z-2611-13
+JE-2611-0049,2026-11-16,2,1110,Card and Bit clearing,0.00,6823.64,Card & Bit settlement Z-2611-13,Z-2611-13
+JE-2611-0050,2026-11-16,1,5000,Purchases - goods for resale,30074.00,0.00,Sapaki invoice INV-SPK-2611-05,INV-SPK-2611-05
+JE-2611-0050,2026-11-16,2,1400,VAT input,5413.32,0.00,Sapaki invoice INV-SPK-2611-05,INV-SPK-2611-05
+JE-2611-0050,2026-11-16,3,2100,Supplier payable - Sapaki,0.00,35487.32,Sapaki invoice INV-SPK-2611-05,INV-SPK-2611-05
+JE-2611-0051,2026-11-16,1,1010,Cash on hand (register + safe),3983.83,0.00,Daily sales Z-2611-14,Z-2611-14
+JE-2611-0051,2026-11-16,2,1110,Card and Bit clearing,10078.77,0.00,Daily sales Z-2611-14,Z-2611-14
+JE-2611-0051,2026-11-16,3,4000,Sales,0.00,11917.47,Daily sales Z-2611-14,Z-2611-14
+JE-2611-0051,2026-11-16,4,2200,VAT output,0.00,2145.13,Daily sales Z-2611-14,Z-2611-14
+JE-2611-0052,2026-11-17,1,1020,Bank current account,10078.77,0.00,Card & Bit settlement Z-2611-14,Z-2611-14
+JE-2611-0052,2026-11-17,2,1110,Card and Bit clearing,0.00,10078.77,Card & Bit settlement Z-2611-14,Z-2611-14
+JE-2611-0053,2026-11-17,1,1010,Cash on hand (register + safe),5678.66,0.00,Daily sales Z-2611-15,Z-2611-15
+JE-2611-0053,2026-11-17,2,1110,Card and Bit clearing,10676.52,0.00,Daily sales Z-2611-15,Z-2611-15
+JE-2611-0053,2026-11-17,3,4000,Sales,0.00,13860.35,Daily sales Z-2611-15,Z-2611-15
+JE-2611-0053,2026-11-17,4,2200,VAT output,0.00,2494.83,Daily sales Z-2611-15,Z-2611-15
+JE-2611-0054,2026-11-18,1,1020,Bank current account,10676.52,0.00,Card & Bit settlement Z-2611-15,Z-2611-15
+JE-2611-0054,2026-11-18,2,1110,Card and Bit clearing,0.00,10676.52,Card & Bit settlement Z-2611-15,Z-2611-15
+JE-2611-0055,2026-11-18,1,1020,Bank current account,12494.21,0.00,Cash deposit to bank DEP-2611-06,DEP-2611-06
+JE-2611-0055,2026-11-18,2,1010,Cash on hand (register + safe),0.00,12494.21,Cash deposit to bank DEP-2611-06,DEP-2611-06
+JE-2611-0056,2026-11-18,1,6220,Electricity,3000.00,0.00,Invoice City Power Co. (fictional) CP-440912,EXP-2611-06
+JE-2611-0056,2026-11-18,2,1400,VAT input,540.00,0.00,Invoice City Power Co. (fictional) CP-440912,EXP-2611-06
+JE-2611-0056,2026-11-18,3,2110,Other vendors payable,0.00,3540.00,Invoice City Power Co. (fictional) CP-440912,EXP-2611-06
+JE-2611-0057,2026-11-18,1,1010,Cash on hand (register + safe),4545.21,0.00,Daily sales Z-2611-16,Z-2611-16
+JE-2611-0057,2026-11-18,2,1110,Card and Bit clearing,9260.48,0.00,Daily sales Z-2611-16,Z-2611-16
+JE-2611-0057,2026-11-18,3,4000,Sales,0.00,11699.67,Daily sales Z-2611-16,Z-2611-16
+JE-2611-0057,2026-11-18,4,2200,VAT output,0.00,2106.02,Daily sales Z-2611-16,Z-2611-16
+JE-2611-0058,2026-11-19,1,1020,Bank current account,9260.48,0.00,Card & Bit settlement Z-2611-16,Z-2611-16
+JE-2611-0058,2026-11-19,2,1110,Card and Bit clearing,0.00,9260.48,Card & Bit settlement Z-2611-16,Z-2611-16
+JE-2611-0059,2026-11-19,1,5000,Purchases - goods for resale,22786.00,0.00,Sapaki invoice INV-SPK-2611-06,INV-SPK-2611-06
+JE-2611-0059,2026-11-19,2,1400,VAT input,4101.48,0.00,Sapaki invoice INV-SPK-2611-06,INV-SPK-2611-06
+JE-2611-0059,2026-11-19,3,2100,Supplier payable - Sapaki,0.00,26887.48,Sapaki invoice INV-SPK-2611-06,INV-SPK-2611-06
+JE-2611-0060,2026-11-19,1,2110,Other vendors payable,354.00,0.00,Payment City Water Co. (fictional) CW-77120,EXP-2611-05
+JE-2611-0060,2026-11-19,2,1020,Bank current account,0.00,354.00,Payment City Water Co. (fictional) CW-77120,EXP-2611-05
+JE-2611-0061,2026-11-19,1,1010,Cash on hand (register + safe),6662.74,0.00,Daily sales Z-2611-17,Z-2611-17
+JE-2611-0061,2026-11-19,2,1110,Card and Bit clearing,12487.68,0.00,Daily sales Z-2611-17,Z-2611-17
+JE-2611-0061,2026-11-19,3,4000,Sales,0.00,16229.17,Daily sales Z-2611-17,Z-2611-17
+JE-2611-0061,2026-11-19,4,2200,VAT output,0.00,2921.25,Daily sales Z-2611-17,Z-2611-17
+JE-2611-0062,2026-11-20,1,1010,Cash on hand (register + safe),6346.61,0.00,Daily sales Z-2611-18,Z-2611-18
+JE-2611-0062,2026-11-20,2,1110,Card and Bit clearing,12652.13,0.00,Daily sales Z-2611-18,Z-2611-18
+JE-2611-0062,2026-11-20,3,4000,Sales,0.00,16100.68,Daily sales Z-2611-18,Z-2611-18
+JE-2611-0062,2026-11-20,4,2200,VAT output,0.00,2898.06,Daily sales Z-2611-18,Z-2611-18
+JE-2611-0063,2026-11-22,1,1020,Bank current account,12487.68,0.00,Card & Bit settlement Z-2611-17,Z-2611-17
+JE-2611-0063,2026-11-22,2,1110,Card and Bit clearing,0.00,12487.68,Card & Bit settlement Z-2611-17,Z-2611-17
+JE-2611-0064,2026-11-22,1,1020,Bank current account,12652.13,0.00,Card & Bit settlement Z-2611-18,Z-2611-18
+JE-2611-0064,2026-11-22,2,1110,Card and Bit clearing,0.00,12652.13,Card & Bit settlement Z-2611-18,Z-2611-18
+JE-2611-0065,2026-11-22,1,1020,Bank current account,17554.56,0.00,Cash deposit to bank DEP-2611-07,DEP-2611-07
+JE-2611-0065,2026-11-22,2,1010,Cash on hand (register + safe),0.00,17554.56,Cash deposit to bank DEP-2611-07,DEP-2611-07
+JE-2611-0066,2026-11-22,1,1010,Cash on hand (register + safe),3256.85,0.00,Daily sales Z-2611-19,Z-2611-19
+JE-2611-0066,2026-11-22,2,1110,Card and Bit clearing,6529.96,0.00,Daily sales Z-2611-19,Z-2611-19
+JE-2611-0066,2026-11-22,3,4000,Sales,0.00,8293.88,Daily sales Z-2611-19,Z-2611-19
+JE-2611-0066,2026-11-22,4,2200,VAT output,0.00,1492.93,Daily sales Z-2611-19,Z-2611-19
+JE-2611-0067,2026-11-23,1,1020,Bank current account,6529.96,0.00,Card & Bit settlement Z-2611-19,Z-2611-19
+JE-2611-0067,2026-11-23,2,1110,Card and Bit clearing,0.00,6529.96,Card & Bit settlement Z-2611-19,Z-2611-19
+JE-2611-0068,2026-11-23,1,5000,Purchases - goods for resale,29016.00,0.00,Sapaki invoice INV-SPK-2611-07,INV-SPK-2611-07
+JE-2611-0068,2026-11-23,2,1400,VAT input,5222.88,0.00,Sapaki invoice INV-SPK-2611-07,INV-SPK-2611-07
+JE-2611-0068,2026-11-23,3,2100,Supplier payable - Sapaki,0.00,34238.88,Sapaki invoice INV-SPK-2611-07,INV-SPK-2611-07
+JE-2611-0069,2026-11-23,1,1010,Cash on hand (register + safe),5466.53,0.00,Daily sales Z-2611-20,Z-2611-20
+JE-2611-0069,2026-11-23,2,1110,Card and Bit clearing,11462.95,0.00,Daily sales Z-2611-20,Z-2611-20
+JE-2611-0069,2026-11-23,3,4000,Sales,0.00,14347.00,Daily sales Z-2611-20,Z-2611-20
+JE-2611-0069,2026-11-23,4,2200,VAT output,0.00,2582.48,Daily sales Z-2611-20,Z-2611-20
+JE-2611-0070,2026-11-24,1,1020,Bank current account,11462.95,0.00,Card & Bit settlement Z-2611-20,Z-2611-20
+JE-2611-0070,2026-11-24,2,1110,Card and Bit clearing,0.00,11462.95,Card & Bit settlement Z-2611-20,Z-2611-20
+JE-2611-0071,2026-11-24,1,1010,Cash on hand (register + safe),3393.50,0.00,Daily sales Z-2611-21,Z-2611-21
+JE-2611-0071,2026-11-24,2,1110,Card and Bit clearing,10188.53,0.00,Daily sales Z-2611-21,Z-2611-21
+JE-2611-0071,2026-11-24,3,4000,Sales,0.00,11510.18,Daily sales Z-2611-21,Z-2611-21
+JE-2611-0071,2026-11-24,4,2200,VAT output,0.00,2071.85,Daily sales Z-2611-21,Z-2611-21
+JE-2611-0072,2026-11-25,1,1020,Bank current account,10188.53,0.00,Card & Bit settlement Z-2611-21,Z-2611-21
+JE-2611-0072,2026-11-25,2,1110,Card and Bit clearing,0.00,10188.53,Card & Bit settlement Z-2611-21,Z-2611-21
+JE-2611-0073,2026-11-25,1,1020,Bank current account,12116.88,0.00,Cash deposit to bank DEP-2611-08,DEP-2611-08
+JE-2611-0073,2026-11-25,2,1010,Cash on hand (register + safe),0.00,12116.88,Cash deposit to bank DEP-2611-08,DEP-2611-08
+JE-2611-0074,2026-11-25,1,2110,Other vendors payable,3540.00,0.00,Payment City Power Co. (fictional) CP-440912,EXP-2611-06
+JE-2611-0074,2026-11-25,2,1020,Bank current account,0.00,3540.00,Payment City Power Co. (fictional) CP-440912,EXP-2611-06
+JE-2611-0075,2026-11-25,1,1010,Cash on hand (register + safe),4908.94,0.00,Daily sales Z-2611-22,Z-2611-22
+JE-2611-0075,2026-11-25,2,1110,Card and Bit clearing,8339.97,0.00,Daily sales Z-2611-22,Z-2611-22
+JE-2611-0075,2026-11-25,3,4000,Sales,0.00,11227.83,Daily sales Z-2611-22,Z-2611-22
+JE-2611-0075,2026-11-25,4,2200,VAT output,0.00,2021.08,Daily sales Z-2611-22,Z-2611-22
+JE-2611-0076,2026-11-26,1,1020,Bank current account,8339.97,0.00,Card & Bit settlement Z-2611-22,Z-2611-22
+JE-2611-0076,2026-11-26,2,1110,Card and Bit clearing,0.00,8339.97,Card & Bit settlement Z-2611-22,Z-2611-22
+JE-2611-0077,2026-11-26,1,5000,Purchases - goods for resale,23442.00,0.00,Sapaki invoice INV-SPK-2611-08,INV-SPK-2611-08
+JE-2611-0077,2026-11-26,2,1400,VAT input,4219.56,0.00,Sapaki invoice INV-SPK-2611-08,INV-SPK-2611-08
+JE-2611-0077,2026-11-26,3,2100,Supplier payable - Sapaki,0.00,27661.56,Sapaki invoice INV-SPK-2611-08,INV-SPK-2611-08
+JE-2611-0078,2026-11-26,1,1010,Cash on hand (register + safe),5210.90,0.00,Daily sales Z-2611-23,Z-2611-23
+JE-2611-0078,2026-11-26,2,1110,Card and Bit clearing,13468.39,0.00,Daily sales Z-2611-23,Z-2611-23
+JE-2611-0078,2026-11-26,3,4000,Sales,0.00,15829.92,Daily sales Z-2611-23,Z-2611-23
+JE-2611-0078,2026-11-26,4,2200,VAT output,0.00,2849.37,Daily sales Z-2611-23,Z-2611-23
+JE-2611-0079,2026-11-27,1,1010,Cash on hand (register + safe),5614.42,0.00,Daily sales Z-2611-24,Z-2611-24
+JE-2611-0079,2026-11-27,2,1110,Card and Bit clearing,13815.32,0.00,Daily sales Z-2611-24,Z-2611-24
+JE-2611-0079,2026-11-27,3,4000,Sales,0.00,16465.89,Daily sales Z-2611-24,Z-2611-24
+JE-2611-0079,2026-11-27,4,2200,VAT output,0.00,2963.85,Daily sales Z-2611-24,Z-2611-24
+JE-2611-0080,2026-11-29,1,1020,Bank current account,13468.39,0.00,Card & Bit settlement Z-2611-23,Z-2611-23
+JE-2611-0080,2026-11-29,2,1110,Card and Bit clearing,0.00,13468.39,Card & Bit settlement Z-2611-23,Z-2611-23
+JE-2611-0081,2026-11-29,1,1020,Bank current account,13815.32,0.00,Card & Bit settlement Z-2611-24,Z-2611-24
+JE-2611-0081,2026-11-29,2,1110,Card and Bit clearing,0.00,13815.32,Card & Bit settlement Z-2611-24,Z-2611-24
+JE-2611-0082,2026-11-29,1,1020,Bank current account,15734.26,0.00,Cash deposit to bank DEP-2611-09,DEP-2611-09
+JE-2611-0082,2026-11-29,2,1010,Cash on hand (register + safe),0.00,15734.26,Cash deposit to bank DEP-2611-09,DEP-2611-09
+JE-2611-0083,2026-11-29,1,1010,Cash on hand (register + safe),2564.05,0.00,Daily sales Z-2611-25,Z-2611-25
+JE-2611-0083,2026-11-29,2,1110,Card and Bit clearing,7873.59,0.00,Daily sales Z-2611-25,Z-2611-25
+JE-2611-0083,2026-11-29,3,4000,Sales,0.00,8845.40,Daily sales Z-2611-25,Z-2611-25
+JE-2611-0083,2026-11-29,4,2200,VAT output,0.00,1592.24,Daily sales Z-2611-25,Z-2611-25
+JE-2611-0084,2026-11-30,1,1020,Bank current account,7873.59,0.00,Card & Bit settlement Z-2611-25,Z-2611-25
+JE-2611-0084,2026-11-30,2,1110,Card and Bit clearing,0.00,7873.59,Card & Bit settlement Z-2611-25,Z-2611-25
+JE-2611-0085,2026-11-30,1,5000,Purchases - goods for resale,29050.00,0.00,Sapaki invoice INV-SPK-2611-09,INV-SPK-2611-09
+JE-2611-0085,2026-11-30,2,1400,VAT input,5229.00,0.00,Sapaki invoice INV-SPK-2611-09,INV-SPK-2611-09
+JE-2611-0085,2026-11-30,3,2100,Supplier payable - Sapaki,0.00,34279.00,Sapaki invoice INV-SPK-2611-09,INV-SPK-2611-09
+JE-2611-0086,2026-11-30,1,2100,Supplier payable - Sapaki,275000.00,0.00,Pay Sapaki October invoices,OB-07
+JE-2611-0086,2026-11-30,2,1020,Bank current account,0.00,275000.00,Pay Sapaki October invoices,OB-07
+JE-2611-0087,2026-11-30,1,6300,Payment processing fees,1939.05,0.00,PayLine processing fee November,EXP-2611-08
+JE-2611-0087,2026-11-30,2,2110,Other vendors payable,0.00,1939.05,PayLine processing fee November,EXP-2611-08
+JE-2611-0088,2026-11-30,1,2110,Other vendors payable,1939.05,0.00,PayLine fee direct debit,EXP-2611-08
+JE-2611-0088,2026-11-30,2,1020,Bank current account,0.00,1939.05,PayLine fee direct debit,EXP-2611-08
+JE-2611-0089,2026-11-30,1,6260,Bookkeeping fees,2000.00,0.00,Invoice Nili - Bookkeeping Services NILI-1126,EXP-2611-07
+JE-2611-0089,2026-11-30,2,1400,VAT input,360.00,0.00,Invoice Nili - Bookkeeping Services NILI-1126,EXP-2611-07
+JE-2611-0089,2026-11-30,3,2110,Other vendors payable,0.00,2360.00,Invoice Nili - Bookkeeping Services NILI-1126,EXP-2611-07
+JE-2611-0090,2026-11-30,1,1010,Cash on hand (register + safe),4694.64,0.00,Daily sales Z-2611-26,Z-2611-26
+JE-2611-0090,2026-11-30,2,1110,Card and Bit clearing,10045.80,0.00,Daily sales Z-2611-26,Z-2611-26
+JE-2611-0090,2026-11-30,3,4000,Sales,0.00,12491.90,Daily sales Z-2611-26,Z-2611-26
+JE-2611-0090,2026-11-30,4,2200,VAT output,0.00,2248.54,Daily sales Z-2611-26,Z-2611-26
+JE-2611-0091,2026-11-30,1,6100,Salaries (gross),32600.00,0.00,Accrue November salaries (pay date Dec 9),PAY-2611
+JE-2611-0091,2026-11-30,2,2300,Salaries payable,0.00,32600.00,Accrue November salaries (pay date Dec 9),PAY-2611
+JE-2611-0092,2026-11-30,1,1300,Inventory,5771.73,0.00,Month-end inventory valuation (count CNT-2611),CNT-2611
+JE-2611-0092,2026-11-30,2,5100,Change in inventory,0.00,5771.73,Month-end inventory valuation (count CNT-2611),CNT-2611
