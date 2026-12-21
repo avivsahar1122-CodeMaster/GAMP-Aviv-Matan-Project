@@ -13,7 +13,7 @@ Annual workshop project.
 
 ## Meeting Schedule
 - **Frequency:** Every two weeks, Mondays at 16:00 (starting November 16, 2026)
-- **Next meeting:** Monday, December 21, 2026, 12:45 (postponed from December 14)
+- **Next meeting:** Monday, December 28, 2026, 16:00
 
 ## Repository Structure
 | Folder | Contents |

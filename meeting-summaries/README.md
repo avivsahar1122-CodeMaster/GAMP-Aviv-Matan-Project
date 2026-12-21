@@ -13,3 +13,4 @@ Meetings are held every two weeks on Mondays at 16:00.
 |---|---|---|---|
 | 1 | 2026-11-15 | Kickoff | [2026-11-15-kickoff.md](2026-11-15-kickoff.md) |
 | 2 | 2026-11-30 | Project Idea Brainstorming | [2026-11-30-idea-brainstorming.md](2026-11-30-idea-brainstorming.md) |
+| 3 | 2026-12-21 | Demo 1 Review | [2026-12-21-demo-1-review.md](2026-12-21-demo-1-review.md) |
